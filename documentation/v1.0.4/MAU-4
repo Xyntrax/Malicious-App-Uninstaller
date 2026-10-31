@@ -1,0 +1,380 @@
+======================== MAU Log ========================
+
+Analyzing {96447065-A735-4A79-BA59-A2679E7BAFEF}...
+----------------------------------------------------------------------------------------------
+                                       UNINSTALL / ARP
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Wireless connectivity service
+  Contact=support@qualcomm.com
+  DisplayName=Killer Network Service
+  DisplayVersion=2.6
+  EstimatedSize=19372
+  HelpLink=https://www.qualcomm.com/support
+  HelpTelephone=
+  InstallDate=20261026
+  InstallLocation=
+  InstallSource=C:\Users\USER\AppData\Local\Temp\szq2whT6JtDPlBJQ\
+  Language=1033
+  ModifyPath=MsiExec.exe /X{96447065-A735-4A79-BA59-A2679E7BAFEF}
+  NoModify=1
+  NoRepair=1
+  Publisher=Qualcomm Technologies Inc.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{96447065-A735-4A79-BA59-A2679E7BAFEF}
+  URLInfoAbout=https://www.qualcomm.com
+  URLUpdateInfo=
+  Version=33947648
+  VersionMajor=2
+  VersionMinor=6
+  WindowsInstaller=1
+RESOLVED: DisplayName=Killer Network Service
+RESOLVED: Publisher=Qualcomm Technologies Inc.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=<none>
+----------------------------------------------------------------------------------------------
+                                       INSTALLER BRANCH
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Wireless connectivity service
+  Contact=support@qualcomm.com
+  DisplayName=Killer Network Service
+  DisplayVersion=2.6
+  EstimatedSize=19372
+  HelpLink=https://www.qualcomm.com/support
+  HelpTelephone=
+  InstallDate=20261026
+  InstallLocation=
+  InstallSource=C:\Users\USER\AppData\Local\Temp\szq2whT6JtDPlBJQ\
+  Language=1033
+  LocalPackage=C:\WINDOWS\Installer\2ac9e710.msi
+  ModifyPath=MsiExec.exe /X{96447065-A735-4A79-BA59-A2679E7BAFEF}
+  NoModify=1
+  NoRepair=1
+  Publisher=Qualcomm Technologies Inc.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{96447065-A735-4A79-BA59-A2679E7BAFEF}
+  URLInfoAbout=https://www.qualcomm.com
+  URLUpdateInfo=
+  Version=33947648
+  VersionMajor=2
+  VersionMinor=6
+  WindowsInstaller=1
+  FAC0A5BB8FCE04984825BECDEB0D4C4CB=K-Ry*T_*i?r'$OS@1~$Yn*S?a'$77=sph1^DIOfG4fZxyaIgD?qc@5wJr=+wO9l(I_wrU?aHJ^=C^2vlEc4dbk@7w=ab6xo,VVn760QKe..Z~91?`0.?&r]YWkey(FEZs9F`uUq@g.CT{@)rCGX9N@!YanpEXuzr[n83UlYtl@^4s1{q+Z[`Fc9sH3AV_@kItCCyfUS.f~,3v+U4Z8)`-,ItuD4^_Jr.YUz^T=mh(j4W0`O950v*kZ.Ws8p0%8o%gY=?mG]rO[Jzk=wq^tc}aBDC_W@eh%%SB?q7=z&`xd0nRLB5rN4!E?LMK^6V@xSg1WbR73*6OAKl!?tVNp{]G]aOClWEy?ftr1UYqzKu3yTV]yonA9wBYS!,E+TJg=1R3%$&}8KX%ro0X}LUndA2LqF=!@`rHX.eKPjE]JPP0IDdK=+WDYD5mcg2}]Vf,VLaW=b(B'N!4lrC
+  AllPatches=
+RESOLVED: DisplayName=Killer Network Service
+RESOLVED: Publisher=Qualcomm Technologies Inc.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\2ac9e710.msi
+----------------------------------------------------------------------------------------------
+                                    UPGRADECODE MEMBERSHIP
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                    COMPONENT REGISTRATION
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                         MSI DATABASE
+----------------------------------------------------------------------------------------------
+
+Cached MSI:
+  Path: C:\WINDOWS\Installer\2ac9e710.msi
+  SHA256: FC870A5ED14512AB04816681CE7FDAB545E455E8E74F76F394486192F33536C5
+  Network: Active network connection detected
+  VirusTotal Report: https://www.virustotal.com/gui/file/FC870A5ED14512AB04816681CE7FDAB545E455E8E74F76F394486192F33536C5
+  Sigcheck: Completed
+Reading cached MSI: C:\WINDOWS\Installer\2ac9e710.msi
+RESOLVED: DisplayName=Killer Network Service
+RESOLVED: Publisher=Qualcomm Technologies Inc.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\2ac9e710.msi
+[Property]
+  P8F6BAB712 | ef6d0e360cef
+  P6A55862EC | 29cab762ba2c
+  P1741D1DC2 | 5261269b2095
+  PD226589D5 | 61e2cf5046a3
+
+  ARPURLINFOABOUT | https://www.qualcomm.com
+  ARPHELPLINK | https://www.qualcomm.com/support
+  ARPCONTACT | support@qualcomm.com
+  ARPCOMMENTS | Wireless connectivity service
+  ARPNOREPAIR | yes
+  ARPNOMODIFY | 1
+  Manufacturer | Qualcomm Technologies Inc.
+  ProductCode | {96447065-A735-4A79-BA59-A2679E7BAFEF}
+  ProductLanguage | 1033
+  ProductName | Killer Network Service
+  ProductVersion | 2.6
+  UpgradeCode | {392F3156-6442-4173-B0B8-20E198E37E9D}
+  SecureCustomProperties | ARPNOMODIFY;ARPNOREPAIR
+  MsiHiddenProperties | WixSilentExec64CmdLine
+[Registry]
+  <none>
+[Class]
+  <none>
+[ProgId]
+  <none>
+[TypeLib]
+  <none>
+[Extension]
+  <none>
+[AppId]
+  <none>
+[Directory]
+  dirf7239c5dc4964ed29f1a17c2c2545944 | dir0e024576973a41db8341f45283a6a3ba | vmmhyy77|Killer Network Service
+  dir0e024576973a41db8341f45283a6a3ba | LocalAppDataFolder | Qualcomm
+  LocalAppDataFolder | TARGETDIR | .
+  TARGETDIR |  | SourceDir
+[Component]
+  cmp9fc5e8f1fd15469c8cb9de7b35012b08 | {18B9EFB6-7ED0-49E8-ACDD-3787EB0B8898} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | filc6fb53fcd3234c4db3824d65240b0a6b
+  cmp58a3147abfe44937ac8229e001414b03 | {AF194E2E-8B61-4527-9254-68A5A807B462} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil0fd455853d84495cb511747ce9e72213
+  cmp494689548eaa4a72b00d8f63d9212e65 | {FBD359E6-2ECE-489D-8D74-52F39BEAFDF2} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | file5a94fbbf9d3459dbf9596c5c3a1f707
+  cmpf10ee4bd93764799a8727abe3ee74f57 | {66E35F7D-C1ED-493D-B1D8-67466EE449D3} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil210097a95bb847199fc0fbfbdd31a016
+  cmpd44cd2205d5347d29d8a85cdd25405e0 | {B38442F7-73E1-4750-B0A2-B2DC9190A93D} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil9ebf57a503a849b48d9fa6975dd94f3c
+  cmp1ea8045ab8864ff795e095dfff7ad5ac | {BBFB9D12-8F1D-446F-A63E-B0225CBB649A} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil1bf92b04488845f0acd7cb6d94c49fdd
+  cmp073fa874c7bb4cf98518085cf6c8b10b | {1282F4FA-DFE8-4411-BE74-B3E18C1CE589} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil8910881783594af7a348b7841050d8bd
+  cmp67dacc6ea8bc4f82b230d7db76787e0b | {56AEC1E0-E882-4C12-B59F-75DF6F5021E6} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | file11ee066a54542eba18f310da37172b0
+  cmp679254c0ef7d4d23b98a8f95aaf1d7e2 | {8C922E90-9DDA-4D28-BA80-A4FF50F103AD} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fildbc2987ab3604976aa43bd07478d40ab
+  cmp33636895c2084910a27292c599e87d45 | {66486AAF-9130-4CAB-9451-075500B0D123} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | filc7bde48f09d24839822cefe3d6abb013
+  cmpb954dfe6d02d4c67a58da04ab84dbe22 | {F0219342-BAA7-4010-A99D-0267389780A5} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | filc4221d8e663b46e68ca7e7af3cfb072f
+  cmpe1bca437f4ed461c9091e61d6c1921be | {98E491D1-AAD1-4615-8907-2A340A6DCA42} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil7acfe67deba943109460c1ffaa8d0386
+  cmpa285789ca2354db0bd45c4b0c5ef5899 | {CDA44F4F-00A6-40F5-9FEF-87DAC68F6348} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil3e57e168c5d14fc4a9be9f9ddc2bfd38
+  cmpb548f7f4bee04166ae1cb1b712ff18d1 | {7C0A0EAF-D9D6-46E6-8CCF-3AB74C510B55} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil70727112bf16408a9dbcb57e6196e6fb
+  cmpb2ec9222f829462abd7e5df86b70aec9 | {C6399C44-4E38-4888-8D0A-4F0C66D226D7} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | filff7a97483fad4359bf3bf9765c1733f3
+  cmpa1c8efe417aa4fcba2aa656acf1a771d | {E3C40E1E-B236-489F-BBE3-F5396AD283C2} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil794455ccd074449c9f2f7edd70725e80
+  cmpc08688f152604ec28e88e6c9d914f91f | {3CADC45E-69C8-4F38-887D-32EA793CD3A4} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil674cfc9c7b284686ad18711ddbe2971e
+  cmp54b1a7bbf9f4418d9df7b61e7fbcb450 | {5575B2A1-D84A-4A80-8B4A-858C1565C8ED} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | filfb5a6cec89004b3f8f93cff7ab2a4249
+  cmp09ba2063db5a4ba383912a36a8a95029 | {A37EF6F5-DA95-4248-A861-9801B0DB666B} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fileb43442fa55c4a0c9be8df4ab98c32de
+  cmp73a0a1f5a9fe42afa61e99e76b9f59a8 | {3036CFB2-79AD-4144-80A2-78DCE8E25D8D} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil8c0ec74afec1457a8fd4b7ada3902bfb
+  cmpd053923395654b31876048a3c6d29af7 | {7088AF47-E7BC-4AAE-9F1F-FF23FD96A05C} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil328d1fc7c4984c39a5e84d9df332934c
+  cmp6e50166973ae4395b3384333845a2224 | {26D181BA-EC2D-45C1-98D4-EC58A3BADA2D} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil5ddb8452659c44efb7bae4a05954063f
+  cmp87c34ac59fb94b7d8880927041bd23fc | {1E416C87-0D53-4632-A60D-64767B78B556} | dirf7239c5dc4964ed29f1a17c2c2545944 | 0 | fil0cfcfd2960ff4f5dad495db3ad32d29e
+[File]
+  filc6fb53fcd3234c4db3824d65240b0a6b | cmp9fc5e8f1fd15469c8cb9de7b35012b08 | build.cmd | 528 | 
+  fil0fd455853d84495cb511747ce9e72213 | cmp58a3147abfe44937ac8229e001414b03 | qqxqgfsf.git|.gitattributes | 52 | 
+  file5a94fbbf9d3459dbf9596c5c3a1f707 | cmp494689548eaa4a72b00d8f63d9212e65 | xxei_for.git|.gitignore | 66 | 
+  fil210097a95bb847199fc0fbfbdd31a016 | cmpf10ee4bd93764799a8727abe3ee74f57 | u6t5diwe.git|.gitkeep | 0 | 
+  fil9ebf57a503a849b48d9fa6975dd94f3c | cmpd44cd2205d5347d29d8a85cdd25405e0 | y1587hgj.tar|Antlr3Runtime.Compile.targets | 5542 | 
+  fil1bf92b04488845f0acd7cb6d94c49fdd | cmp1ea8045ab8864ff795e095dfff7ad5ac | jbem-4ql.csp|Antlr3Runtime.csproj | 3783 | 
+  fil8910881783594af7a348b7841050d8bd | cmp073fa874c7bb4cf98518085cf6c8b10b | tyzl33-i.use|Antlr3Runtime.csproj.user | 2600 | 
+  file11ee066a54542eba18f310da37172b0 | cmp67dacc6ea8bc4f82b230d7db76787e0b | 9jq_qdex.lnk|Antlr3Runtime.lnk | 972 | 
+  fildbc2987ab3604976aa43bd07478d40ab | cmp679254c0ef7d4d23b98a8f95aaf1d7e2 | hj7iwvrv.sln|Antlr3Runtime.sln | 995 | 
+  filc7bde48f09d24839822cefe3d6abb013 | cmp33636895c2084910a27292c599e87d45 | g85qsjxx.con|app.config | 637 | 
+  filc4221d8e663b46e68ca7e7af3cfb072f | cmpb954dfe6d02d4c67a58da04ab84dbe22 | i9hvaizn.cs|AssemblyInfo.cs | 455 | 
+  fil7acfe67deba943109460c1ffaa8d0386 | cmpe1bca437f4ed461c9091e61d6c1921be | qa4mnhmx.md|CHANGELOG.md | 486 | 
+  fil3e57e168c5d14fc4a9be9f9ddc2bfd38 | cmpa285789ca2354db0bd45c4b0c5ef5899 | fpuxqu93|CONTRIBUTORS | 61 | 
+  fil70727112bf16408a9dbcb57e6196e6fb | cmpb548f7f4bee04166ae1cb1b712ff18d1 | xd4mv4yy.pro|Defaults.props | 3784 | 
+  filff7a97483fad4359bf3bf9765c1733f3 | cmpb2ec9222f829462abd7e5df86b70aec9 | hukn-l4p.pro|Directory.Build.props | 274 | 
+  fil794455ccd074449c9f2f7edd70725e80 | cmpa1c8efe417aa4fcba2aa656acf1a771d | filelist | 343 | 
+  fil674cfc9c7b284686ad18711ddbe2971e | cmpc08688f152604ec28e88e6c9d914f91f | LICENSE | 1098 | 
+  filfb5a6cec89004b3f8f93cff7ab2a4249 | cmp54b1a7bbf9f4418d9df7b61e7fbcb450 | MSBuild.exe | 255904 | 4.8.9032.0
+  fileb43442fa55c4a0c9be8df4ab98c32de | cmp09ba2063db5a4ba383912a36a8a95029 | t09vezox.con|NuGet.config | 212 | 
+  fil8c0ec74afec1457a8fd4b7ada3902bfb | cmp73a0a1f5a9fe42afa61e99e76b9f59a8 | q7w1hrjp.con|packages.config | 211 | 
+  fil328d1fc7c4984c39a5e84d9df332934c | cmpd053923395654b31876048a3c6d29af7 | README.md | 622 | 
+  fil5ddb8452659c44efb7bae4a05954063f | cmp6e50166973ae4395b3384333845a2224 | hdt0a_5b.res|Resources.resx | 19517928 | 
+  fil0cfcfd2960ff4f5dad495db3ad32d29e | cmp87c34ac59fb94b7d8880927041bd23fc | fyxduilu.tmp|runtime_4237.tmp | 251 | 
+[ServiceInstall]
+  <none>
+[CustomAction]
+  SetCA_c61e54380f464eee81bcd885b78b865f | 51 | CA_c61e54380f464eee81bcd885b78b865f | [System64Folder]cmd.exe
+  CA_c61e54380f464eee81bcd885b78b865f | 242 | CA_c61e54380f464eee81bcd885b78b865f | /d /s /c "cd /d "[dirf7239c5dc4964ed29f1a17c2c2545944]" && start "" "[dirf7239c5dc4964ed29f1a17c2c2545944]Antlr3Runtime.lnk""
+[Binary]
+  <none>
+[InstallExecuteSequence]
+  CostInitialize |  | 800
+  FileCost |  | 900
+  CostFinalize |  | 1000
+  InstallValidate |  | 1400
+  InstallInitialize |  | 1500
+  InstallFiles |  | 4000
+  InstallFinalize |  | 6600
+  PublishFeatures |  | 6300
+  PublishProduct |  | 6400
+  SetCA_c61e54380f464eee81bcd885b78b865f | NOT REMOVE~="ALL" | 6601
+  CA_c61e54380f464eee81bcd885b78b865f | NOT REMOVE~="ALL" | 6602
+  ValidateProductID |  | 700
+  ProcessComponents |  | 1600
+
+  UnpublishFeatures |  | 1800
+  RemoveFiles |  | 3500
+  RegisterUser |  | 6000
+  RegisterProduct |  | 6100
+[Shortcut]
+  <none>
+RESOLVED: DisplayName=Killer Network Service
+RESOLVED: Publisher=Qualcomm Technologies Inc.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\2ac9e710.msi
+----------------------------------------------------------------------------------------------
+                                    LIVE COM REGISTRATION
+----------------------------------------------------------------------------------------------
+
+COM sweep: skipped
+----------------------------------------------------------------------------------------------
+                             APP PATHS / REGISTERED APPLICATIONS
+----------------------------------------------------------------------------------------------
+
+App Paths hits: 0; RegisteredApplications hits: 0
+----------------------------------------------------------------------------------------------
+                                RAW REGISTRY SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Raw ProductCode sweep: skipped
+----------------------------------------------------------------------------------------------
+                              NAME / PUBLISHER SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Name/publisher sweep: skipped
+----------------------------------------------------------------------------------------------
+                                        REGISTRY KEYS
+----------------------------------------------------------------------------------------------
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{96447065-A735-4A79-BA59-A2679E7BAFEF}
+----------------------------------------------------------------------------------------------
+                                      REGISTRY KEY PATHS
+----------------------------------------------------------------------------------------------
+
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\.gitattributes
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\.gitignore
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\.gitkeep
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Antlr3Runtime.Compile.targets
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Antlr3Runtime.csproj
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Antlr3Runtime.csproj.user
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Antlr3Runtime.lnk
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Antlr3Runtime.sln
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\app.config
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\AssemblyInfo.cs
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\build.cmd
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\CHANGELOG.md
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\CONTRIBUTORS
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Defaults.props
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Directory.Build.props
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\filelist
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\LICENSE
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\MSBuild.exe
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\NuGet.config
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\packages.config
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\README.md
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\Resources.resx
+  C:\Users\USER\AppData\Local\Qualcomm\Killer Network Service\runtime_4237.tmp
+----------------------------------------------------------------------------------------------
+                                            FILES
+----------------------------------------------------------------------------------------------
+
+  c:\users\user\appdata\local\qualcomm\killer network service\.gitattributes
+  c:\users\user\appdata\local\qualcomm\killer network service\.gitignore
+  c:\users\user\appdata\local\qualcomm\killer network service\.gitkeep
+  c:\users\user\appdata\local\qualcomm\killer network service\antlr3runtime.compile.targets
+  c:\users\user\appdata\local\qualcomm\killer network service\antlr3runtime.csproj
+  c:\users\user\appdata\local\qualcomm\killer network service\antlr3runtime.csproj.user
+  c:\users\user\appdata\local\qualcomm\killer network service\antlr3runtime.lnk
+  c:\users\user\appdata\local\qualcomm\killer network service\antlr3runtime.sln
+  c:\users\user\appdata\local\qualcomm\killer network service\app.config
+  c:\users\user\appdata\local\qualcomm\killer network service\assemblyinfo.cs
+  c:\users\user\appdata\local\qualcomm\killer network service\build.cmd
+  c:\users\user\appdata\local\qualcomm\killer network service\changelog.md
+  c:\users\user\appdata\local\qualcomm\killer network service\contributors
+  c:\users\user\appdata\local\qualcomm\killer network service\defaults.props
+  c:\users\user\appdata\local\qualcomm\killer network service\directory.build.props
+  c:\users\user\appdata\local\qualcomm\killer network service\filelist
+  c:\users\user\appdata\local\qualcomm\killer network service\license
+  c:\users\user\appdata\local\qualcomm\killer network service\msbuild.exe
+  c:\users\user\appdata\local\qualcomm\killer network service\nuget.config
+  c:\users\user\appdata\local\qualcomm\killer network service\packages.config
+  c:\users\user\appdata\local\qualcomm\killer network service\readme.md
+  c:\users\user\appdata\local\qualcomm\killer network service\resources.resx
+  c:\users\user\appdata\local\qualcomm\killer network service\runtime_4237.tmp
+----------------------------------------------------------------------------------------------
+                                         DIRECTORIES
+----------------------------------------------------------------------------------------------
+
+  MISSING c:\users\user\appdata\local\qualcomm\killer network service
+  EXISTS c:\windows\installer
+
+Analysis complete in 5.0s.
+Found 122 traces.
+
+----------------------------------------------------------------------------------------------
+                                           REMOVAL
+----------------------------------------------------------------------------------------------
+
+Selected: 32
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{96447065-A735-4A79-BA59-A2679E7BAFEF}
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{96447065-A735-4A79-BA59-A2679E7BAFEF}\UninstallString
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\InstallProperties
+  c:\windows\installer\2ac9e710.msi
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\6513F293244637140B8B021E893EE7D9\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\09E229C8ADD982D4AB084AFF051F30DA\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\0E1CEA65288E21C45BF957FDF605126E\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\1A2B5755A48D08A4B8A458C851568CDE\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\1D194E891DAA51649870A243A0D6AC24\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\21D9BFBBD1F8F6446AE30B22C5BB46A9\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\2439120F7AAB01049AD920768379085A\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\2BFC6303DA974414082A87CD8E2ED5D8\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\44C9936C83E48884D8A0F4C0662D627D\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\5F6FE73A59AD84248A1689100BBD66B6\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\6BFE9B810DE78E94CADD7378BEB08889\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\6E953DBFECE2D984D847253FB9AEDF2F\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\74FA8807CB7EEAA4F9F1FF32DF690AC5\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\78C614E135D023646AD04667B7875B65\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\7F24483B1E3705740B2A2BCD19099AD3\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\AB181D62D2CE1C54894DCE853AABADD2\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\AF4F28218EFD1144EB473B1EC8C15E98\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\D7F53E66DE1CD3941B8D7664E64E943D\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\E1E04C3E632BF984BB3E5F93A62D382C\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\E2E491FA16B872542945865A8A704B26\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\E54CDAC38C9683F488D723AE97C33D4A\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\F4F44ADC6A005F04F9FE78AD6CF83684\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\FAA684660319BAC449157055000B1D32\56074469537A97A4AB952A76E9B7FAFE
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\FAE0A0C76D9D6E64C8FCA37BC415B055\56074469537A97A4AB952A76E9B7FAFE
+
+Deleted items:
+  [File] c:\windows\installer\2ac9e710.msi
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{96447065-A735-4A79-BA59-A2679E7BAFEF}\UninstallString
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\6513F293244637140B8B021E893EE7D9\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\09E229C8ADD982D4AB084AFF051F30DA\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\0E1CEA65288E21C45BF957FDF605126E\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\1A2B5755A48D08A4B8A458C851568CDE\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\1D194E891DAA51649870A243A0D6AC24\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\21D9BFBBD1F8F6446AE30B22C5BB46A9\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\2439120F7AAB01049AD920768379085A\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\2BFC6303DA974414082A87CD8E2ED5D8\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\44C9936C83E48884D8A0F4C0662D627D\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\5F6FE73A59AD84248A1689100BBD66B6\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\6BFE9B810DE78E94CADD7378BEB08889\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\6E953DBFECE2D984D847253FB9AEDF2F\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\74FA8807CB7EEAA4F9F1FF32DF690AC5\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\78C614E135D023646AD04667B7875B65\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\7F24483B1E3705740B2A2BCD19099AD3\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\AB181D62D2CE1C54894DCE853AABADD2\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\AF4F28218EFD1144EB473B1EC8C15E98\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\D7F53E66DE1CD3941B8D7664E64E943D\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\E1E04C3E632BF984BB3E5F93A62D382C\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\E2E491FA16B872542945865A8A704B26\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\E54CDAC38C9683F488D723AE97C33D4A\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\F4F44ADC6A005F04F9FE78AD6CF83684\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\FAA684660319BAC449157055000B1D32\56074469537A97A4AB952A76E9B7FAFE
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Components\FAE0A0C76D9D6E64C8FCA37BC415B055\56074469537A97A4AB952A76E9B7FAFE
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\InstallProperties
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Features
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Patches
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE\Usage
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2834276626-2316175016-3043644273-1000\Products\56074469537A97A4AB952A76E9B7FAFE
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{96447065-A735-4A79-BA59-A2679E7BAFEF}
+
+Removal summary: Deleted=32 Scheduled=0 Failed=0
