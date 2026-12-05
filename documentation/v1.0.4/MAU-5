@@ -1,0 +1,229 @@
+======================== MAU Log ========================
+
+Analyzing {9E9CEE81-A470-49AF-8C83-5A8B17D15823}...
+----------------------------------------------------------------------------------------------
+                                       UNINSTALL / ARP
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=USB controller management
+  Contact=support@ti.com
+  DisplayName=Thunderbolt Helper
+  DisplayVersion=6.9
+  EstimatedSize=44120
+  HelpLink=https://www.ti.com/support
+  HelpTelephone=
+  InstallDate=20261130
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\9hx4flZsxdNl98PU\
+  Language=1033
+  ModifyPath=MsiExec.exe /X{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+  NoModify=1
+  NoRepair=1
+  Publisher=Texas Instruments Inc.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+  URLInfoAbout=https://www.ti.com
+  URLUpdateInfo=
+  Version=101253120
+  VersionMajor=6
+  VersionMinor=9
+  WindowsInstaller=1
+RESOLVED: DisplayName=Thunderbolt Helper
+RESOLVED: Publisher=Texas Instruments Inc.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=<none>
+----------------------------------------------------------------------------------------------
+                                       INSTALLER BRANCH
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=USB controller management
+  Contact=support@ti.com
+  DisplayName=Thunderbolt Helper
+  DisplayVersion=6.9
+  EstimatedSize=44120
+  HelpLink=https://www.ti.com/support
+  HelpTelephone=
+  InstallDate=20261130
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\9hx4flZsxdNl98PU\
+  Language=1033
+  LocalPackage=C:\WINDOWS\Installer\2c1cf3b1.msi
+  ModifyPath=MsiExec.exe /X{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+  NoModify=1
+  NoRepair=1
+  Publisher=Texas Instruments Inc.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+  URLInfoAbout=https://www.ti.com
+  URLUpdateInfo=
+  Version=101253120
+  VersionMajor=6
+  VersionMinor=9
+  WindowsInstaller=1
+  FD44B5B50AC9B4790A3E07AB7EAD43C93=Y*@jF[mvg8Q(xUCpky$^vG$9?f]Jj8hy`gcYU!]CT]r0)ax=p?jHOov])~3fxHw(2j!=j9Q!~5]~[{5KV2C4z13My@xqs[kOI?*!e{rCJCdZj=Oqj!!J}rl?Yedcw&K9(95=a`qEG}p5b7C(?RA,^@nUP~kyps6)!H&[V?y(X9*E0Itv4E[8`69JFv9~_8QRZa(RW,=XX-pEU$d_i?z-}HV$xq(5b(Sr=='4?@%toVk.}LHF)[_pH*0Wg8@sX5h.FNs]SqV[?)5J8=[K0]m@J]MEB'5YxjgU,A7.[8OyYG.Ts3Z=xA1jh@lEZH1K3ja?[9)PdGpLg@ME2tA$X{S53}DYGey}B?D4h'G*kKrw+}D-'d%i_AmFKyP?PGVHT]fj,s?!a@x4X'^_T5G9?t~~T1RE7?j9.$ma`3gZ^&^!en4RG9K~o%=P+T2W
+  AllPatches=
+RESOLVED: DisplayName=Thunderbolt Helper
+RESOLVED: Publisher=Texas Instruments Inc.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\2c1cf3b1.msi
+----------------------------------------------------------------------------------------------
+                                    UPGRADECODE MEMBERSHIP
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                    COMPONENT REGISTRATION
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                         MSI DATABASE
+----------------------------------------------------------------------------------------------
+
+<cached MSI unavailable>
+LocalPackage=C:\WINDOWS\Installer\2c1cf3b1.msi
+----------------------------------------------------------------------------------------------
+                                    LIVE COM REGISTRATION
+----------------------------------------------------------------------------------------------
+
+COM sweep: skipped
+----------------------------------------------------------------------------------------------
+                             APP PATHS / REGISTERED APPLICATIONS
+----------------------------------------------------------------------------------------------
+
+App Paths hits: 0; RegisteredApplications hits: 0
+----------------------------------------------------------------------------------------------
+                                RAW REGISTRY SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Raw ProductCode sweep: skipped
+----------------------------------------------------------------------------------------------
+                              NAME / PUBLISHER SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Name/publisher sweep: skipped
+----------------------------------------------------------------------------------------------
+                                        REGISTRY KEYS
+----------------------------------------------------------------------------------------------
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+----------------------------------------------------------------------------------------------
+                                      REGISTRY KEY PATHS
+----------------------------------------------------------------------------------------------
+
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\.gitattributes
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\.gitignore
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\.gitkeep
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\app.config
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\AssemblyInfo.cs
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\CHANGELOG.md
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\Common.props
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\config_5f239.dat
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\CONTRIBUTORS
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\Directory.Build.props
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\filelist
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\global.json
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\LICENSE
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\MicrosoftIdentityModelAbstractions.csproj
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\MicrosoftIdentityModelAbstractions.csproj.user
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\MicrosoftIdentityModelAbstractions.sln
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\MicrosoftIdentityModelAbstractions.targets
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\MicrosoftIdentityModelAbstractions.wsf
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\MSBuild.exe
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\packages.config
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\README.md
+  C:\Users\Redacted\AppData\Local\TexasInstruments\Thunderbolt Helper\Resources.resx
+----------------------------------------------------------------------------------------------
+                                            FILES
+----------------------------------------------------------------------------------------------
+
+  <none>
+----------------------------------------------------------------------------------------------
+                                         DIRECTORIES
+----------------------------------------------------------------------------------------------
+
+  EXISTS c:\windows\installer
+Analysis complete in 0.2s.
+Found 55 traces.
+
+----------------------------------------------------------------------------------------------
+                                           REMOVAL
+----------------------------------------------------------------------------------------------
+
+Selected: 30
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{9E9CEE81-A470-49AF-8C83-5A8B17D15823}\UninstallString
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\A2C4BC4E8BFC2654FB6E36C37A30F966\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\04834274DDCB58B47B4111FCCFD778E5\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\0502EF099B659134CB8719AED1F7B104\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\0E486D4F57918814A8AEE02EF5457873\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\2EF430C82F735484E9BDD93DAC1A8DD9\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\317C1C7412E1E9C4483D170DD290C531\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\33FF997FA76522E4094491A771E51598\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\3FCA3231BF6CB2A4B953822F6F2716EB\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\463A0A6FECBF10D43A724A9265FD3A94\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\55A1A09B4BD75FC4C99598053CBD0863\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\61F789E5CCDAD304A8CE0A1145718269\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\6AE62426041DC88469480A06F317065F\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\6DEEF2664BD848046A859A4CDEE9484A\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\74BEA1D85CEADE94C8FD45096A4BB153\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\7CE4BBF562FE7804DB560B5539FB9F4A\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\83ACECA67381AD64882470000EBEB0A4\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\8A9EE9CFDE33E9D4A8F504FC6BC24400\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\92CD45844194F904E8831C6B1F559E55\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\9D9F2DC0C6A0ACF4DBB466F7CFC13456\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\B6F886E1D5C39BC48A44215A3DF4B724\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\C90C6CB29D96AB34E848372A57D8E8D6\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\D72F4BAB7280E724DA8FD84411A64C29\18EEC9E9074AFA94C838A5B8711D8532
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\F6FF27947F6923546A5EB75D4478B9B5\18EEC9E9074AFA94C838A5B8711D8532
+
+Deleted items:
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{9E9CEE81-A470-49AF-8C83-5A8B17D15823}\UninstallString
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\A2C4BC4E8BFC2654FB6E36C37A30F966\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\04834274DDCB58B47B4111FCCFD778E5\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\0502EF099B659134CB8719AED1F7B104\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\0E486D4F57918814A8AEE02EF5457873\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\2EF430C82F735484E9BDD93DAC1A8DD9\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\317C1C7412E1E9C4483D170DD290C531\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\33FF997FA76522E4094491A771E51598\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\3FCA3231BF6CB2A4B953822F6F2716EB\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\463A0A6FECBF10D43A724A9265FD3A94\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\55A1A09B4BD75FC4C99598053CBD0863\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\61F789E5CCDAD304A8CE0A1145718269\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\6AE62426041DC88469480A06F317065F\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\6DEEF2664BD848046A859A4CDEE9484A\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\74BEA1D85CEADE94C8FD45096A4BB153\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\7CE4BBF562FE7804DB560B5539FB9F4A\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\83ACECA67381AD64882470000EBEB0A4\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\8A9EE9CFDE33E9D4A8F504FC6BC24400\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\92CD45844194F904E8831C6B1F559E55\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\9D9F2DC0C6A0ACF4DBB466F7CFC13456\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\B6F886E1D5C39BC48A44215A3DF4B724\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\C90C6CB29D96AB34E848372A57D8E8D6\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\D72F4BAB7280E724DA8FD84411A64C29\18EEC9E9074AFA94C838A5B8711D8532
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Components\F6FF27947F6923546A5EB75D4478B9B5\18EEC9E9074AFA94C838A5B8711D8532
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\InstallProperties
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Features
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Patches
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532\Usage
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-3722116013-498803513-1959922148-1001\Products\18EEC9E9074AFA94C838A5B8711D8532
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{9E9CEE81-A470-49AF-8C83-5A8B17D15823}
+
+MSI ZIP:
+  Status: Failed
+  Reason: MSI Not Found
+
+Removal summary: Deleted=30 Scheduled=0 Failed=0
