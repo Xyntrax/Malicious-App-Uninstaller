@@ -1,0 +1,736 @@
+======================== MAU Log ========================
+
+Analyzing {B342AA0B-3D57-4579-B8A3-E38901FE914B}...
+----------------------------------------------------------------------------------------------
+                                       UNINSTALL / ARP
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=
+  Contact=
+  DisplayName=Prepare_Flock
+  DisplayVersion=9.9.9.0
+  EstimatedSize=6976
+  HelpLink=
+  HelpTelephone=
+  InstallDate=20261206
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\wa3kuvnVzfIiJ1le\
+  Language=0
+  ModifyPath=MsiExec.exe /I{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+  Publisher=Anxiety Merry
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /I{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+  URLInfoAbout=
+  URLUpdateInfo=
+  Version=151584777
+  VersionMajor=9
+  VersionMinor=9
+  WindowsInstaller=1
+RESOLVED: DisplayName=Prepare_Flock
+RESOLVED: Publisher=Anxiety Merry
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=<none>
+----------------------------------------------------------------------------------------------
+                                       INSTALLER BRANCH
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=
+  Contact=
+  DisplayName=Prepare_Flock
+  DisplayVersion=9.9.9.0
+  EstimatedSize=6976
+  HelpLink=
+  HelpTelephone=
+  InstallDate=20261206
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\wa3kuvnVzfIiJ1le\
+  Language=0
+  LocalPackage=C:\WINDOWS\Installer\9245e3a.msi
+  ModifyPath=MsiExec.exe /I{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+  Publisher=Anxiety Merry
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /I{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+  URLInfoAbout=
+  URLUpdateInfo=
+  Version=151584777
+  VersionMajor=9
+  VersionMinor=9
+  WindowsInstaller=1
+  Main=+rFSqyDPNFEGVJ+YZ@YQWBMD.Kxz1Cft@gCbf]^02=I1+CW-UF{J,]8eBQ]DGAK~,$PiNCOnNj*rqc]Coy$,y+0Z4EHgu}&?iSLN?I5X@+N_kA7?[fcN.Fo98FJt+Qce[C8,k)i~RlOHcD'(?8do5BtM1)uh[L8FO}aG=%@A]Fma.75YO%qYS%0DG8TdcDmw%KuCvmLiz07CR8'mZFs0+y%&XjrES1JrG'N(vBaa^kV@uR8,M8KAL%%FXEJq-p^hm^cl3Be8d$1]yB`SeYW7qL3).JbK1^1I!BQIYMbbtC=P5$WbinWHWD!x.yL_MO3OmxwweY}TDBd&_%^RWJ[Kb,eiO%_HiFY+`3xF+HxJ@4T(ZO{DYCpXa7NpAO=NHKKAYHE}@Ev_Th3,U6}79TeqGQJEBBApoZKKu'0W53f}7AFY`FQ,3)P5D}CWIy!6o6)CXFMS!eP@ZaW-V^Pkc{r8bEwze0wLCqWhg5{P5k!U!C-16zKux3.H3VB!M~mULDwx7]SpkjLOrrDetve+(DFDVopRYSn@!b&D7kF&CCGMjCCLNdiEZ'sO3?2S6C?+~{sp]poje!J[4@_h+F~NIXzr,XOKcf}daTXYMFu+RxpHuZN@kLf!I)Y^eCyBeBv@Qxf!c*q5_YE4LDf2KE`7CVfHFg4p@CD[+B}iHp&xaWEPx+0[BH2MaC[TFMO%ONJFiv5CMYW)=CQelot4+A@aqNYQku'x}BUq5wkGc{iNS8*QnwWLrANdQ?W-*1A2Oi{USU4GmC-,X&,b-J}Uus%zW=,*5FpPw+lYoZH4TCk0^githD^[h)Vq3A6F(j7L^a+yHEcD`feaa+sf',N~YEDM=Btll0&d4BP![i*6c?FSvDU$ieoawJeD5^8fMWx*!Fc4SCZov}i!9G@__$wqBD~74)5zeVcfAl0DmqYGSEO+3(dO!uueKPmY`q%&ZE&4Yg`'$FR_},NCm2VxqB2JG*L{0^$8UeiE6@A_)B`PG)q$8K7%o{`vx60vjAy,O`Vt,W`^a)7Kudw'fBfNRvKN69[gmCq]vu~I2CyfnVcAS!7T{En{bke-UC*G'ErA_rBtI5!*8{&kID+}at7=[y?Ll7.6),mMjCOl4%-ZvXPv
+  AllPatches=
+RESOLVED: DisplayName=Prepare_Flock
+RESOLVED: Publisher=Anxiety Merry
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\9245e3a.msi
+----------------------------------------------------------------------------------------------
+                                    UPGRADECODE MEMBERSHIP
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                    COMPONENT REGISTRATION
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                         MSI DATABASE
+----------------------------------------------------------------------------------------------
+
+Cached MSI:
+  Path: C:\WINDOWS\Installer\9245e3a.msi
+  SHA256: 6E1DE653C259D693724A4D8C9289C5508BB642ABE17991083420FAE8F80E3742
+  Network: Active network connection detected
+  VirusTotal Report: https://www.virustotal.com/gui/file/6E1DE653C259D693724A4D8C9289C5508BB642ABE17991083420FAE8F80E3742
+  Sigcheck: Completed
+Reading cached MSI: C:\WINDOWS\Installer\9245e3a.msi
+RESOLVED: DisplayName=Prepare_Flock
+RESOLVED: Publisher=Anxiety Merry
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\9245e3a.msi
+[Property]
+  UpgradeCode | {70B0BF58-34E1-4189-97B4-CF84DC818BF1}
+  LIMITUI | 1
+  Manufacturer | Anxiety Merry
+  ProductCode | {B342AA0B-3D57-4579-B8A3-E38901FE914B}
+  ProductLanguage | 0
+  ProductName | Prepare_Flock
+  ProductVersion | 9.9.9.0
+  SecureCustomProperties | WIX_DOWNGRADE_DETECTED;WIX_UPGRADE_DETECTED
+[Registry]
+  <none>
+[Class]
+  <none>
+[ProgId]
+  <none>
+[TypeLib]
+  <none>
+[Extension]
+  <none>
+[AppId]
+  <none>
+[Directory]
+  INSTALLFOLDER | LocalAppDataFolder | rtm86jdp|Prepare_Flock
+  LocalAppDataFolder | TARGETDIR | LocalApp
+  TARGETDIR |  | SourceDir
+[Component]
+  C1 | {E19BAA8A-1670-5EC0-A8DD-271AD9215F81} | INSTALLFOLDER | 256 | F1
+  C2 | {23443295-D91B-5484-8DBA-49566BAF4C27} | INSTALLFOLDER | 256 | F2
+  C3 | {1961A246-6657-5EFE-95AF-22407F590A59} | INSTALLFOLDER | 256 | F3
+  C4 | {1F17B434-3162-556D-8A02-2D18EAC3EF55} | INSTALLFOLDER | 256 | F4
+  C5 | {F93E04B4-7E03-5AD6-8CCA-670C84DE9177} | INSTALLFOLDER | 256 | F5
+  C6 | {4C7027DD-6F0F-5039-A455-B7B6CE29EA43} | INSTALLFOLDER | 256 | F6
+  C7 | {1BA6BE93-98A9-55E6-91AF-60C76C7D0565} | INSTALLFOLDER | 256 | F7
+  C8 | {47BF40F2-92F8-518C-9319-B1EC7400175E} | INSTALLFOLDER | 256 | F8
+  C9 | {459C2E17-9E6D-5F41-A724-98351F5E189B} | INSTALLFOLDER | 256 | F9
+  C10 | {617BC6DC-94E1-5944-8FB1-BFED641E7AC8} | INSTALLFOLDER | 256 | F10
+  C11 | {83ACE491-9794-5F33-8099-27090E54EE5C} | INSTALLFOLDER | 256 | F11
+  C12 | {6323E712-A102-53B7-853B-90916BCFC01C} | INSTALLFOLDER | 256 | F12
+  C13 | {70F0D09D-23D7-5C00-A4FE-81A7A52A9CD2} | INSTALLFOLDER | 256 | F13
+  C14 | {B854A55C-E3F0-53D8-B633-0E9408BC3B13} | INSTALLFOLDER | 256 | F14
+  C15 | {29C10B6A-21D9-50E9-B1B5-B9B229F7457D} | INSTALLFOLDER | 256 | F15
+  C16 | {C93C7DE2-87DF-58DA-A2A3-F1720820E979} | INSTALLFOLDER | 256 | F16
+  C17 | {BD92B98F-D172-51F0-BF2B-00A5C1DCC76E} | INSTALLFOLDER | 256 | F17
+  C18 | {7BB692C9-E10E-5FB2-9A95-5FF68B74B16C} | INSTALLFOLDER | 256 | F18
+  C19 | {9BC5A467-5BA5-55D0-8CFA-F376E72F0E77} | INSTALLFOLDER | 256 | F19
+  C20 | {99639290-1E81-5B25-B90E-FF30F6AA293E} | INSTALLFOLDER | 256 | F20
+  C21 | {631D7024-5BF4-51DC-BF7D-C26EDE59AD92} | INSTALLFOLDER | 256 | F21
+  C22 | {3E2E5E9B-62A1-5F60-B39F-AE7C568F4293} | INSTALLFOLDER | 256 | F22
+  C23 | {DA750FC1-5541-5F1C-A009-A77E97D9DB20} | INSTALLFOLDER | 256 | F23
+  C24 | {B6E503E3-77D5-5C53-9999-27F3350EC5C5} | INSTALLFOLDER | 256 | F24
+  C25 | {3664B4EE-F4F2-5406-8D2D-DF6F2D6CF963} | INSTALLFOLDER | 256 | F25
+  C26 | {73221AB4-E99D-5874-A3C4-B387F5D0B07A} | INSTALLFOLDER | 256 | F26
+  C27 | {EB904E29-53FE-574E-8DDD-7DDF7BD4374D} | INSTALLFOLDER | 256 | F27
+  C28 | {3C24A2A7-608D-54FF-8B38-06553251995C} | INSTALLFOLDER | 256 | F28
+  C29 | {3021667A-6DA5-54AF-8708-48E9198BD5CC} | INSTALLFOLDER | 256 | F29
+  C30 | {33A9F415-8833-5DA9-BC78-CBFD44E8586E} | INSTALLFOLDER | 256 | F30
+  C31 | {B06F224D-BC04-5EB7-88BC-D1DF4424164C} | INSTALLFOLDER | 256 | F31
+  C32 | {66B3E09C-264F-563A-9D33-8EF0C5614402} | INSTALLFOLDER | 256 | F32
+  C33 | {A8AB3DA8-AA12-5871-8E23-34ACE14FD165} | INSTALLFOLDER | 256 | F33
+  C34 | {4D479C97-1A24-5136-817E-F20BDFBD897D} | INSTALLFOLDER | 256 | F34
+  C35 | {52C4B8D4-DB86-5612-B54C-B67AA3659A5E} | INSTALLFOLDER | 256 | F35
+  C36 | {741E2A2E-E02B-54D0-A94B-F2EB39B120AF} | INSTALLFOLDER | 256 | F36
+  C37 | {CEDFDD66-F808-53F7-B619-37D0298B9C78} | INSTALLFOLDER | 256 | F37
+  C38 | {D830C408-0ECB-5079-A87C-189315F87A2C} | INSTALLFOLDER | 256 | F38
+  C39 | {8779190D-A603-5682-B714-221C11DD108F} | INSTALLFOLDER | 256 | F39
+  C40 | {9533B6CC-A31D-5DF7-A858-CAD041C3F932} | INSTALLFOLDER | 256 | F40
+  C41 | {A55F3B96-39E0-5975-8714-5F8F3C00035E} | INSTALLFOLDER | 256 | F41
+  C42 | {A63AFFCE-BA5D-5B6F-BAD1-F0BC470382C0} | INSTALLFOLDER | 256 | F42
+  C43 | {9B8CBF1C-BFFE-51B7-A47A-CD095DB87901} | INSTALLFOLDER | 256 | F43
+  C44 | {B51F97C6-D845-59F4-B496-05DC989C5459} | INSTALLFOLDER | 256 | F44
+  C45 | {755D122C-6CB7-5D58-AEB0-939C92FB6002} | INSTALLFOLDER | 256 | F45
+  C46 | {AA00B30C-315D-581A-82D3-1E355A46F0BF} | INSTALLFOLDER | 256 | F46
+  C47 | {D49B09F4-7550-5BD1-9219-C3B7EBA87FBD} | INSTALLFOLDER | 256 | F47
+  C48 | {ACF339F3-E7F4-5C0F-A9EB-6AAD3FDF90A9} | INSTALLFOLDER | 256 | F48
+  C49 | {D49475C9-F18D-5390-9EB7-4770DC98493E} | INSTALLFOLDER | 256 | F49
+  C50 | {391837A4-AFF3-5123-BC03-41E069F7EE06} | INSTALLFOLDER | 256 | F50
+  C51 | {F8A4ABA7-90A9-5032-B58C-27914F0FF0A6} | INSTALLFOLDER | 256 | F51
+  C52 | {EDC17964-A378-5321-B15F-BC6FE262C8C2} | INSTALLFOLDER | 256 | F52
+  C53 | {F1832AA4-EF2A-5488-9ECE-2CB663E89889} | INSTALLFOLDER | 256 | F53
+  C54 | {B46198A3-DCBC-55A8-8812-32E435A256EA} | INSTALLFOLDER | 256 | F54
+  C55 | {3E7BFC15-07EC-585B-A1F0-E23D0413E370} | INSTALLFOLDER | 256 | F55
+  C56 | {135505D5-43B2-5667-BAC6-311FB82210F1} | INSTALLFOLDER | 256 | F56
+[File]
+  F1 | C1 | zqivpkys.exe|aarch64-w64-mingw32-dlltool.exe | 73216 | 
+  F2 | C2 | 46329qcv.exe|aarch64-w64-mingw32uwp-as.exe | 16896 | 
+  F3 | C3 | qcpd5yhy.dll|api-ms-win-crt-convert-l1-1-0.dll | 25056 | 10.0.22000.194
+  F4 | C4 | zwh4bbxj.exe|armv7-w64-mingw32-readelf.exe | 15872 | 
+  F5 | C5 | backup.c | 27099 | 
+  F6 | C6 | btree.c | 397653 | 
+  F7 | C7 | nypq5b2n.exe|createdump.exe | 57680 | 6.0.2824.12007
+  F8 | C8 | ybuhseuu.exe|deplister.exe | 137728 | 
+  F9 | C9 | wq5smgmk.txt|FunctionalConsent_es-MX.txt | 680 | 
+  F10 | C10 | 4u0l7pos.txt|FunctionalConsent_nl-NL.txt | 634 | 
+  F11 | C11 | wokeq1ir.txt|gfe-oss-licenses.txt | 250541 | 
+  F12 | C12 | gray.svg | 1029 | 
+  F13 | C13 | j4jpcmdz.exe|i686-w64-mingw32-dlltool.exe | 73216 | 
+  F14 | C14 | pga46sbo.exe|i686-w64-mingw32-gcc.exe | 16896 | 
+  F15 | C15 | index.js | 2560 | 
+  F16 | C16 | launch.txt | 36 | 
+  F17 | C17 | a_8or3rx.tlo|link.10968-rc.read.1.tlog | 2 | 
+  F18 | C18 | xrkns6h6.tlo|link.8904.write.1.tlog | 2 | 
+  F19 | C19 | ktod5oci.cac|Little088.cache | 29042 | 
+  F20 | C20 | llvm-cov.exe | 412160 | 
+  F21 | C21 | llvm-ml.exe | 48128 | 
+  F22 | C22 | mem3.c | 20197 | 
+  F23 | C23 | chqhrzwb.tlb|Microsoft.VisualStudio.ProductKeyDialog.tlb | 4608 | 17.0.35527.66
+  F24 | C24 | agv8avdz.js|normalizeDataUri.js | 673 | 
+  F25 | C25 | notify.c | 10619 | 
+  F26 | C26 | objcopy.exe | 15872 | 
+  F27 | C27 | adsswjng.htm|overview-tree.html | 4479 | 
+  F28 | C28 | parse.y | 68196 | 
+  F29 | C29 | jtkmqakc.bat|phar.phar.bat | 43 | 
+  F30 | C30 | ah4qdhco.in|pkgIndex.tcl.in | 334 | 
+  F31 | C31 | d4slrrnl.png|playstation-logo.png | 6492 | 
+  F32 | C32 | pragma.h | 23770 | 
+  F33 | C33 | uqxd-pqc.htm|PrivacyPolicy_cs-CZ.htm | 169310 | 
+  F34 | C34 | akqvnjg4.htm|PrivacyPolicy_hu-HU.htm | 171020 | 
+  F35 | C35 | nlsw20ho.exe|QTAgent_35.exe | 25120 | 17.0.35410.144
+  F36 | C36 | random.c | 4419 | 
+  F37 | C37 | README | 1338 | 
+  F38 | C38 | opknvrpn.js|readSingleFile.js | 664 | 
+  F39 | C39 | 5nksw4ac.tcl|spaceanal.tcl | 30307 | 
+  F40 | C40 | n8jafjf7.eps|sqlite370.eps | 347823 | 
+  F41 | C41 | 6z5b0kkh.in|sqlite_cfg.h.in | 3778 | 
+  F42 | C42 | surprise.img | 460048 | 
+  F43 | C43 | umd0x-kb.dll|System.Drawing.Primitives.dll | 130208 | 6.0.2824.12007
+  F44 | C44 | wkmoleb3.dll|System.Memory.dll | 173728 | 6.0.2824.12007
+  F45 | C45 | jglvip3e.dll|System.Reflection.Metadata.dll | 1130672 | 6.0.2824.12007
+  F46 | C46 | wgqcw7fn.dll|System.Security.Cryptography.Primitives.dll | 134832 | 6.0.2824.12007
+  F47 | C47 | foghxrho.dll|System.Security.Principal.Windows.dll | 151712 | 6.0.2824.12007
+  F48 | C48 | eyciaqde.dll|System.Threading.dll | 80048 | 6.0.2824.12007
+  F49 | C49 | update.c | 50585 | 
+  F50 | C50 | b2bkiz3d.htm|W3C-HTMLValidator.htm | 230 | 
+  F51 | C51 | z2uaqmlz.exe|WinChuckle.exe | 1107552 | 3.3.18.0
+  F52 | C52 | f0dw-gwg.exe|x86_64-w64-mingw32-widl.exe | 515072 | 
+  F53 | C53 | vilqfy6w.exe|x86_64-w64-mingw32uwp-ar.exe | 15872 | 
+  F54 | C54 | f0rdl6lq.exe|x86_64-w64-mingw32uwp-clang++.exe | 16896 | 
+  F55 | C55 | b_nalraq.exe|x86_64-w64-mingw32uwp-dlltool.exe | 73216 | 
+  F56 | C56 | kpmgkio1.exe|x86_64-w64-mingw32uwp-widl.exe | 515072 | 
+[ServiceInstall]
+  <none>
+[CustomAction]
+  RunApp | 226 | INSTALLFOLDER | cmd /c start "" "WinChuckle.exe" "Little088.cache"
+[Binary]
+  <none>
+[InstallExecuteSequence]
+  RunApp | NOT Installed AND NOT REMOVE | 6601
+  CostInitialize |  | 800
+  FileCost |  | 900
+  CostFinalize |  | 1000
+  InstallValidate |  | 1400
+  InstallInitialize |  | 1500
+  InstallFiles |  | 4000
+  InstallFinalize |  | 6600
+  PublishFeatures |  | 6300
+  PublishProduct |  | 6400
+  FindRelatedProducts |  | 25
+  LaunchConditions |  | 100
+  ValidateProductID |  | 700
+  MigrateFeatureStates |  | 1200
+  ProcessComponents |  | 1600
+  UnpublishFeatures |  | 1800
+  RemoveFiles |  | 3500
+  RemoveFolders |  | 3600
+  CreateFolders |  | 3700
+  RegisterUser |  | 6000
+  RegisterProduct |  | 6100
+  RemoveExistingProducts |  | 1401
+[Shortcut]
+  <none>
+RESOLVED: DisplayName=Prepare_Flock
+RESOLVED: Publisher=Anxiety Merry
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\9245e3a.msi
+----------------------------------------------------------------------------------------------
+                                    LIVE COM REGISTRATION
+----------------------------------------------------------------------------------------------
+
+COM sweep: skipped
+----------------------------------------------------------------------------------------------
+                             APP PATHS / REGISTERED APPLICATIONS
+----------------------------------------------------------------------------------------------
+
+App Paths hits: 0; RegisteredApplications hits: 0
+----------------------------------------------------------------------------------------------
+                                RAW REGISTRY SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Raw ProductCode sweep: skipped
+----------------------------------------------------------------------------------------------
+                              NAME / PUBLISHER SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Name/publisher sweep: skipped
+----------------------------------------------------------------------------------------------
+                                        REGISTRY KEYS
+----------------------------------------------------------------------------------------------
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+----------------------------------------------------------------------------------------------
+                                      REGISTRY KEY PATHS
+----------------------------------------------------------------------------------------------
+
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\aarch64-w64-mingw32-dlltool.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\aarch64-w64-mingw32uwp-as.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\api-ms-win-crt-convert-l1-1-0.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\armv7-w64-mingw32-readelf.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\backup.c
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\btree.c
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\createdump.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\deplister.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\FunctionalConsent_es-MX.txt
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\FunctionalConsent_nl-NL.txt
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\gfe-oss-licenses.txt
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\gray.svg
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\i686-w64-mingw32-dlltool.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\i686-w64-mingw32-gcc.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\index.js
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\launch.txt
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\link.10968-rc.read.1.tlog
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\link.8904.write.1.tlog
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\Little088.cache
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\llvm-cov.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\llvm-ml.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\mem3.c
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\Microsoft.VisualStudio.ProductKeyDialog.tlb
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\normalizeDataUri.js
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\notify.c
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\objcopy.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\overview-tree.html
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\parse.y
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\phar.phar.bat
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\pkgIndex.tcl.in
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\playstation-logo.png
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\pragma.h
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\PrivacyPolicy_cs-CZ.htm
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\PrivacyPolicy_hu-HU.htm
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\QTAgent_35.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\random.c
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\README
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\readSingleFile.js
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\spaceanal.tcl
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\sqlite370.eps
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\sqlite_cfg.h.in
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\surprise.img
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\System.Drawing.Primitives.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\System.Memory.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\System.Reflection.Metadata.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\System.Security.Cryptography.Primitives.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\System.Security.Principal.Windows.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\System.Threading.dll
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\update.c
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\W3C-HTMLValidator.htm
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\WinChuckle.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\x86_64-w64-mingw32-widl.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\x86_64-w64-mingw32uwp-ar.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\x86_64-w64-mingw32uwp-clang++.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\x86_64-w64-mingw32uwp-dlltool.exe
+  C:\Users\Redacted\AppData\Local\Prepare_Flock\x86_64-w64-mingw32uwp-widl.exe
+----------------------------------------------------------------------------------------------
+                                            FILES
+----------------------------------------------------------------------------------------------
+
+  c:\users\Redacted\appdata\local\prepare_flock\aarch64-w64-mingw32-dlltool.exe
+  SHA256: 6FEE0067A67C3458CDBAD3F74624F0E8C5B44FC9A04343DDE025C7CED2A1E303
+  c:\users\Redacted\appdata\local\prepare_flock\aarch64-w64-mingw32uwp-as.exe
+  SHA256: 9AEFD53DD91FD0E6541F27170A8321903C1CE3EDF44A974586BEB96C7336DDA2
+  c:\users\Redacted\appdata\local\prepare_flock\api-ms-win-crt-convert-l1-1-0.dll
+  SHA256: 14694879F9C3C52FBD7DDE96BF5D67B9768B067C80D5567BE55B37262E9DBD54
+  c:\users\Redacted\appdata\local\prepare_flock\armv7-w64-mingw32-readelf.exe
+  SHA256: B0B48A418510F50574B73ED6728DEC643F09A1AD1798F0CCDBE654CA33DCFFFC
+  c:\users\Redacted\appdata\local\prepare_flock\backup.c
+  SHA256: EE4CBFC7D8AFB311D12CC106D645764A3E18266694F003438B410BFA33764EF7
+  c:\users\Redacted\appdata\local\prepare_flock\btree.c
+  SHA256: 7299E6946D4C8A42AE714A5448C67E52EDEEE11CB31BBA1319C2C6BBE7042613
+  c:\users\Redacted\appdata\local\prepare_flock\createdump.exe
+  SHA256: 995F078AFAC713BF5FE9F34FF5FE396C5D9183148C34D18EC26104CC8F7CE735
+  c:\users\Redacted\appdata\local\prepare_flock\deplister.exe
+  SHA256: 418C5B6562BA424EF2434E0BF2F2791835AA064655929F0B08B35281F3D45AD2
+  c:\users\Redacted\appdata\local\prepare_flock\functionalconsent_es-mx.txt
+  SHA256: ECA9F56A46ACD7418199436729E9617E78C87BA041303C8FC805E810EA57835A
+  c:\users\Redacted\appdata\local\prepare_flock\functionalconsent_nl-nl.txt
+  SHA256: 6FD412BE265F6EC1159054457C3AB3AC354E5A4D79C26F324FA621E8ACCA52E8
+  c:\users\Redacted\appdata\local\prepare_flock\gfe-oss-licenses.txt
+  SHA256: 6D9285EAFFE3F14749C680ECBB1702CBF9DD90CE578BE84DB1418F8286CB8416
+  c:\users\Redacted\appdata\local\prepare_flock\gray.svg
+  SHA256: C6C8E48A11F76362832F880E2396013F011C9F3B4A9C6732BC666E03F954D82B
+  c:\users\Redacted\appdata\local\prepare_flock\i686-w64-mingw32-dlltool.exe
+  SHA256: 6FEE0067A67C3458CDBAD3F74624F0E8C5B44FC9A04343DDE025C7CED2A1E303
+  c:\users\Redacted\appdata\local\prepare_flock\i686-w64-mingw32-gcc.exe
+  SHA256: 9AEFD53DD91FD0E6541F27170A8321903C1CE3EDF44A974586BEB96C7336DDA2
+  c:\users\Redacted\appdata\local\prepare_flock\index.js
+  SHA256: F91A2EA9D1E69616416B09C339853116D1F6DC9430ED4C830EF6C9FB28FA3FD1
+  c:\users\Redacted\appdata\local\prepare_flock\launch.txt
+  SHA256: 623914BC28E1314AF7FEDD5378FFD9B22A61F2D8C714AB40EDCC19BB7834A1F1
+  c:\users\Redacted\appdata\local\prepare_flock\link.10968-rc.read.1.tlog
+  SHA256: B3D510EF04275CA8E698E5B3CBB0ECE3949EF9252F0CDC839E9EE347409A2209
+  c:\users\Redacted\appdata\local\prepare_flock\link.8904.write.1.tlog
+  SHA256: B3D510EF04275CA8E698E5B3CBB0ECE3949EF9252F0CDC839E9EE347409A2209
+  c:\users\Redacted\appdata\local\prepare_flock\little088.cache
+  SHA256: 7D41BE6031606E66FE3DE054FA16CEE2C99BB66B7A1AA88D59FCD75F6FAEE16E
+  c:\users\Redacted\appdata\local\prepare_flock\llvm-cov.exe
+  SHA256: C9046040DF7FFD40FED62E9428C34A64EAE9112B7662B1B96DC310E3916C617E
+  c:\users\Redacted\appdata\local\prepare_flock\llvm-ml.exe
+  SHA256: E7B4DB4420A1586B2BA50C8C09FDD8154969A3A7E020E3BD3C27C95F53BF63AC
+  c:\users\Redacted\appdata\local\prepare_flock\mem3.c
+  SHA256: 1CECFCF846693F21FD3F47B239A45A9986AC60EB852EAE76D2387126B4A5CAD9
+  c:\users\Redacted\appdata\local\prepare_flock\microsoft.visualstudio.productkeydialog.tlb
+  SHA256: 2F0D62855417321E812A62A7FB50174BD9AE283B93163E6EE61ED478D4390D37
+  c:\users\Redacted\appdata\local\prepare_flock\normalizedatauri.js
+  SHA256: B8BAF3BA4EAD8AA8BDFB95FD7624E4B71ACB485CC81A5929FD3476492BF06455
+  c:\users\Redacted\appdata\local\prepare_flock\notify.c
+  SHA256: FCE5EECE2EA53B9AE4243E3295A4E67B11193C1A1F84EFC6ADDB2D9D7BBA8512
+  c:\users\Redacted\appdata\local\prepare_flock\objcopy.exe
+  SHA256: B0B48A418510F50574B73ED6728DEC643F09A1AD1798F0CCDBE654CA33DCFFFC
+  c:\users\Redacted\appdata\local\prepare_flock\overview-tree.html
+  SHA256: 11B33922B7B7801CB10E0BC3AF6D9076DC19593CAA9C9F2A4AD18F5938B26257
+  c:\users\Redacted\appdata\local\prepare_flock\parse.y
+  SHA256: 69999DB06FF5032B4B4C3950F74408B48810434BAFBA2E34F6EB966B11AE9ED7
+  c:\users\Redacted\appdata\local\prepare_flock\phar.phar.bat
+  SHA256: EF0F0BD1E919EE96C7D20547F7A823218CD73452F36C47D1A22F2726D5D64308
+  c:\users\Redacted\appdata\local\prepare_flock\pkgindex.tcl.in
+  SHA256: AC0D5E3AC483B9C3D5755058FF5D56C0738DBFDB841D274126DC2B5AD812651E
+  c:\users\Redacted\appdata\local\prepare_flock\playstation-logo.png
+  SHA256: B865206A2BC69C9FA300A11A03B9EE4ED440E8A08A00DD39283DDA2D839E6211
+  c:\users\Redacted\appdata\local\prepare_flock\pragma.h
+  SHA256: 77AA26C4E456096DDCD5ECB781AD68CA6C717B69729BB3C1C1D3A46BBCCD6AF0
+  c:\users\Redacted\appdata\local\prepare_flock\privacypolicy_cs-cz.htm
+  SHA256: 8A1FEE543ED919281B1A72DB0DCE459B57C874418CE716ADE16E0E5FAF6B484E
+  c:\users\Redacted\appdata\local\prepare_flock\privacypolicy_hu-hu.htm
+  SHA256: 0DC4CACFE3400F0A6E74CDFB568E58DA425B0AB60FBB1706B3047D1668CAAA8E
+  c:\users\Redacted\appdata\local\prepare_flock\qtagent_35.exe
+  SHA256: D2E83933429296792B6F50DC7704940B6BBB5840FD4795F2D262480139D4AF16
+  c:\users\Redacted\appdata\local\prepare_flock\random.c
+  SHA256: D25BA0221B50349BB75AB568813E6F9F4882F883DBE093DD06859D40439BDB2A
+  c:\users\Redacted\appdata\local\prepare_flock\readme
+  SHA256: CB94B23C8D1C99464DD2C2D80D3B6F02B371B95E8AE10F8DBF918142E94AD413
+  c:\users\Redacted\appdata\local\prepare_flock\readsinglefile.js
+  SHA256: B92D37756A6266207C90F789D997E6C71FF5A2EDB1BEF0AD00A45A1BA0D63149
+  c:\users\Redacted\appdata\local\prepare_flock\spaceanal.tcl
+  SHA256: 1D6B36D7BEB629EAB6AE78F0964A04C85762A21DD7B57B9C22DC0F138A672F94
+  c:\users\Redacted\appdata\local\prepare_flock\sqlite370.eps
+  SHA256: 6E2AF9D6B8287EFB8AA077E1C185B025A022AA16A3C5C15A0558EA099ACDC465
+  c:\users\Redacted\appdata\local\prepare_flock\sqlite_cfg.h.in
+  SHA256: B403C842ED0E141B72F53B6263389BC12F488015A23950E5D4C8077905820B57
+  c:\users\Redacted\appdata\local\prepare_flock\surprise.img
+  SHA256: D73146FBA55E89545824F354E70C83A4DC8C93665CA69EFFC8F048EF4971F076
+  c:\users\Redacted\appdata\local\prepare_flock\system.drawing.primitives.dll
+  SHA256: 7EF4BC539F1D9C99B51DBA13FCCEA548E0D57DCD547F71E24AABBCC6D05C5872
+  c:\users\Redacted\appdata\local\prepare_flock\system.memory.dll
+  SHA256: 87B46960B1E56EB2F7F021014EF77FDEC8265D6154926B799BE5B3654A1959C6
+  c:\users\Redacted\appdata\local\prepare_flock\system.reflection.metadata.dll
+  SHA256: 184C417FC656A21D5F6BD3512F92D64A2993C9222C1EC37FBF69CE87A091ECDB
+  c:\users\Redacted\appdata\local\prepare_flock\system.security.cryptography.primitives.dll
+  SHA256: 0EBA6120939A6A3638D2F691CE0F2A8B3888918267A11272930BE0885D769097
+  c:\users\Redacted\appdata\local\prepare_flock\system.security.principal.windows.dll
+  SHA256: 24B45934145C4F0CCDE78F44FB596015B74A364F06F57813F46EB4709603D061
+  c:\users\Redacted\appdata\local\prepare_flock\system.threading.dll
+  SHA256: FE6BF116A647E455101785AAD86B68229E611C9B1D5A6BE00D53385DA4FD11D2
+  c:\users\Redacted\appdata\local\prepare_flock\update.c
+  SHA256: E09295E66CF2DD64E6FBE55A8D4BDCF5C0ABA1B68960DE6B3EFE859D938CDD4F
+  c:\users\Redacted\appdata\local\prepare_flock\w3c-htmlvalidator.htm
+  SHA256: 37ABCAA20FC5032E878EC541B1F4920CE4EFC4B9123270EDA1E65BBF11B7DBC6
+  c:\users\Redacted\appdata\local\prepare_flock\winchuckle.exe
+  SHA256: 5D69A932A077FEE044B193C28E84564143F5C7E51079AB48E88FEF74AB0B77B7
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32-widl.exe
+  SHA256: 5B29A15ABAB63DDB5A17FD856248A30BF90B2309D865F6552AAC6C03DB530B88
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-ar.exe
+  SHA256: B0B48A418510F50574B73ED6728DEC643F09A1AD1798F0CCDBE654CA33DCFFFC
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-clang++.exe
+  SHA256: 9AEFD53DD91FD0E6541F27170A8321903C1CE3EDF44A974586BEB96C7336DDA2
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-dlltool.exe
+  SHA256: 6FEE0067A67C3458CDBAD3F74624F0E8C5B44FC9A04343DDE025C7CED2A1E303
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-widl.exe
+  SHA256: 5B29A15ABAB63DDB5A17FD856248A30BF90B2309D865F6552AAC6C03DB530B88
+----------------------------------------------------------------------------------------------
+                                         DIRECTORIES
+----------------------------------------------------------------------------------------------
+
+  EXISTS c:\users\Redacted\appdata\local\prepare_flock
+  EXISTS c:\windows\installer
+Analysis complete in 3.0s.
+Found 146 traces.
+
+----------------------------------------------------------------------------------------------
+                                           REMOVAL
+----------------------------------------------------------------------------------------------
+
+Selected: 121
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B342AA0B-3D57-4579-B8A3-E38901FE914B}\UninstallString
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\InstallProperties
+  c:\windows\installer\9245e3a.msi
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\85FB0B071E439814794BFC48CD18B81F\B0AA243B75D397548B3A3E9810EF19B4
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\0929369918E152B59BE0FF036FAA92E3\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\llvm-cov.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\194ECA38497933F508997290E045EEC5\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\gfe-oss-licenses.txt
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\1CF057AD1455C1F50A907AE7799DBD02\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\microsoft.visualstudio.productkeydialog.tlb
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\217E3236201A7B3558B30919B6FC0CC1\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\gray.svg
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\2ED7C39CFD78AD852A3A1F2780029E97\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\launch.txt
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\2F04FB748F29C81539911BCE470071E5\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\deplister.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\39EB6AB19A896E5519FA067CC6D75056\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\createdump.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\3A89164BCBCD8A558821234E532A65AE\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-clang++.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\3E305E6B5D7735C59999723F53E05C5C\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\normalizedatauri.js
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\3F933FCA4F7EF0C59ABEA6DAF3FD099A\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\system.threading.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4207D1364FB5CD15FBD72CE6ED95DA29\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\llvm-ml.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\434B71F12613D655A820D281AE3CFE55\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\armv7-w64-mingw32-readelf.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\46971CDE873A12351BF5CBF62E268C2C\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32-widl.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4A7381933FFA3215CB30140E967FEE60\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\w3c-htmlvalidator.htm
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4AA2381FA2FE8845E9ECC26B368E8998\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-ar.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4B40E39F30E76DA5C8AC76C048ED1977\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\backup.c
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4BA12237D99E47853A4C3B785F0D0BA7\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\objcopy.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4D8B4C2568BD21655BC46BA73A56A9E5\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\qtagent_35.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4F90B94D05571DB529913C7BBE8AF7DB\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\system.security.principal.windows.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\514F9A3333889AD5CB87BCDF448E85E6\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\pkgindex.tcl.in
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\51CFB7E3CE70B5851A0F2ED340313E07\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-dlltool.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\59234432B19D4845D8AB9465B6FAC472\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\aarch64-w64-mingw32uwp-as.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\5D5055312B347665AB6C13F18B22011F\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-widl.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\642A16917566EFE559FA2204F795A095\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\api-ms-win-crt-convert-l1-1-0.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\66DDFDEC808F7F356B91730D92B8C987\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\readme
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\69B3F55A0E9357957841F5F8C30030E5\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\sqlite_cfg.h.in
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\6C79F15B548D4F954B6950CD89C94595\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\system.memory.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\71E2C954D6E914F57A428953F1E581B9\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\functionalconsent_es-mx.txt
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\764A5CB95AB50D55C8AF3F677EF2E077\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\little088.cache
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\79C974D442A1631518E72FB0FDDB98D7\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\privacypolicy_hu-hu.htm
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\7A2A42C3D806FF45B8836055231599C5\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\parse.y
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\7ABA4A8F9A0923055BC87219F4F00F6A\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\winchuckle.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\804C038DBCE097058AC78139518FA7C2\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\readsinglefile.js
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\8AD3BA8A21AA1785E83243CA1EF41D56\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\privacypolicy_cs-cz.htm
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\92E409BEEF35E475D8DDD7FDB74D73D4\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\overview-tree.html
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\9C296BB7E01E2BF5A959F56FB8471BC6\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\link.8904.write.1.tlog
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\9C57494DD81F0935E97B7407CD8994E3\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\update.c
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\A6B01C929D129E051B5B9B2B927F54D7\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\index.js
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\A76612035AD6FA457880849E91B85DCC\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\phar.phar.bat
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\A8AAB91E07610CE58ADD72A19D12F518\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\aarch64-w64-mingw32-dlltool.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\B9E5E2E31A2606F53BF9EAC765F82439\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\mem3.c
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C03B00AAD513A185283DE153A5640FFB\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\system.security.cryptography.primitives.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C1FBC8B9EFFB7B154AA7DC90D58B9710\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\system.drawing.primitives.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C221D5577BC685D5EA0B39C929BF0620\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\system.reflection.metadata.dll
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C55A458B0F3E8D356B33E04980CBB331\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\i686-w64-mingw32-gcc.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C90E3B66F462A365D933E80F5C164420\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\pragma.h
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\CC6B3359D13A7FD58A85AC0D143C9F23\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\sqlite370.eps
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\CD6CB7161E494495F81BFBDE46E1A78C\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\functionalconsent_nl-nl.txt
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\D0919778306A28657B4122C111DD01F8\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\spaceanal.tcl
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\D422F60B40CB7BE588CB1DFD444261C4\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\playstation-logo.png
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\D90D0F077D3200C54AEF187A5AA2C92D\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\i686-w64-mingw32-dlltool.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\DD7207C4F0F693054A557B6BEC92AE34\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\btree.c
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\E2A2E147B20E0D459AB42FBE931B02FA\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\random.c
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\ECFFA36AD5ABF6B5AB1D0FCB7430280C\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\surprise.img
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\EE4B46632F4F6045D8D2FDF6D2C69F36\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\notify.c
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\F89B29DB271D0F15FBB2005A1CCD7CE6\B0AA243B75D397548B3A3E9810EF19B4
+  c:\users\Redacted\appdata\local\prepare_flock\link.10968-rc.read.1.tlog
+
+Deleted items:
+  [File] c:\windows\installer\9245e3a.msi
+  [File] c:\users\Redacted\appdata\local\prepare_flock\readme
+  [File] c:\users\Redacted\appdata\local\prepare_flock\mem3.c
+  [File] c:\users\Redacted\appdata\local\prepare_flock\parse.y
+  [File] c:\users\Redacted\appdata\local\prepare_flock\btree.c
+  [File] c:\users\Redacted\appdata\local\prepare_flock\gray.svg
+  [File] c:\users\Redacted\appdata\local\prepare_flock\backup.c
+  [File] c:\users\Redacted\appdata\local\prepare_flock\update.c
+  [File] c:\users\Redacted\appdata\local\prepare_flock\index.js
+  [File] c:\users\Redacted\appdata\local\prepare_flock\pragma.h
+  [File] c:\users\Redacted\appdata\local\prepare_flock\random.c
+  [File] c:\users\Redacted\appdata\local\prepare_flock\notify.c
+  [File] c:\users\Redacted\appdata\local\prepare_flock\launch.txt
+  [File] c:\users\Redacted\appdata\local\prepare_flock\llvm-ml.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\objcopy.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\llvm-cov.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\surprise.img
+  [File] c:\users\Redacted\appdata\local\prepare_flock\deplister.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\phar.phar.bat
+  [File] c:\users\Redacted\appdata\local\prepare_flock\sqlite370.eps
+  [File] c:\users\Redacted\appdata\local\prepare_flock\spaceanal.tcl
+  [File] c:\users\Redacted\appdata\local\prepare_flock\createdump.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\qtagent_35.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\winchuckle.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\pkgindex.tcl.in
+  [File] c:\users\Redacted\appdata\local\prepare_flock\sqlite_cfg.h.in
+  [File] c:\users\Redacted\appdata\local\prepare_flock\little088.cache
+  [File] c:\users\Redacted\appdata\local\prepare_flock\system.memory.dll
+  [File] c:\users\Redacted\appdata\local\prepare_flock\readsinglefile.js
+  [File] c:\users\Redacted\appdata\local\prepare_flock\overview-tree.html
+  [File] c:\users\Redacted\appdata\local\prepare_flock\normalizedatauri.js
+  [File] c:\users\Redacted\appdata\local\prepare_flock\gfe-oss-licenses.txt
+  [File] c:\users\Redacted\appdata\local\prepare_flock\system.threading.dll
+  [File] c:\users\Redacted\appdata\local\prepare_flock\playstation-logo.png
+  [File] c:\users\Redacted\appdata\local\prepare_flock\w3c-htmlvalidator.htm
+  [File] c:\users\Redacted\appdata\local\prepare_flock\link.8904.write.1.tlog
+  [File] c:\users\Redacted\appdata\local\prepare_flock\privacypolicy_hu-hu.htm
+  [File] c:\users\Redacted\appdata\local\prepare_flock\privacypolicy_cs-cz.htm
+  [File] c:\users\Redacted\appdata\local\prepare_flock\i686-w64-mingw32-gcc.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\link.10968-rc.read.1.tlog
+  [File] c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32-widl.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\functionalconsent_es-mx.txt
+  [File] c:\users\Redacted\appdata\local\prepare_flock\functionalconsent_nl-nl.txt
+  [File] c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-ar.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\i686-w64-mingw32-dlltool.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\armv7-w64-mingw32-readelf.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\aarch64-w64-mingw32uwp-as.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\system.drawing.primitives.dll
+  [File] c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-widl.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\system.reflection.metadata.dll
+  [File] c:\users\Redacted\appdata\local\prepare_flock\aarch64-w64-mingw32-dlltool.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-clang++.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\x86_64-w64-mingw32uwp-dlltool.exe
+  [File] c:\users\Redacted\appdata\local\prepare_flock\api-ms-win-crt-convert-l1-1-0.dll
+  [File] c:\users\Redacted\appdata\local\prepare_flock\system.security.principal.windows.dll
+  [File] c:\users\Redacted\appdata\local\prepare_flock\microsoft.visualstudio.productkeydialog.tlb
+  [File] c:\users\Redacted\appdata\local\prepare_flock\system.security.cryptography.primitives.dll
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B342AA0B-3D57-4579-B8A3-E38901FE914B}\UninstallString
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\85FB0B071E439814794BFC48CD18B81F\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\0929369918E152B59BE0FF036FAA92E3\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\194ECA38497933F508997290E045EEC5\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\1CF057AD1455C1F50A907AE7799DBD02\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\217E3236201A7B3558B30919B6FC0CC1\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\2ED7C39CFD78AD852A3A1F2780029E97\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\2F04FB748F29C81539911BCE470071E5\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\39EB6AB19A896E5519FA067CC6D75056\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\3A89164BCBCD8A558821234E532A65AE\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\3E305E6B5D7735C59999723F53E05C5C\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\3F933FCA4F7EF0C59ABEA6DAF3FD099A\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4207D1364FB5CD15FBD72CE6ED95DA29\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\434B71F12613D655A820D281AE3CFE55\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\46971CDE873A12351BF5CBF62E268C2C\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4A7381933FFA3215CB30140E967FEE60\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4AA2381FA2FE8845E9ECC26B368E8998\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4B40E39F30E76DA5C8AC76C048ED1977\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4BA12237D99E47853A4C3B785F0D0BA7\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4D8B4C2568BD21655BC46BA73A56A9E5\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\4F90B94D05571DB529913C7BBE8AF7DB\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\514F9A3333889AD5CB87BCDF448E85E6\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\51CFB7E3CE70B5851A0F2ED340313E07\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\59234432B19D4845D8AB9465B6FAC472\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\5D5055312B347665AB6C13F18B22011F\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\642A16917566EFE559FA2204F795A095\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\66DDFDEC808F7F356B91730D92B8C987\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\69B3F55A0E9357957841F5F8C30030E5\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\6C79F15B548D4F954B6950CD89C94595\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\71E2C954D6E914F57A428953F1E581B9\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\764A5CB95AB50D55C8AF3F677EF2E077\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\79C974D442A1631518E72FB0FDDB98D7\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\7A2A42C3D806FF45B8836055231599C5\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\7ABA4A8F9A0923055BC87219F4F00F6A\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\804C038DBCE097058AC78139518FA7C2\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\8AD3BA8A21AA1785E83243CA1EF41D56\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\92E409BEEF35E475D8DDD7FDB74D73D4\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\9C296BB7E01E2BF5A959F56FB8471BC6\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\9C57494DD81F0935E97B7407CD8994E3\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\A6B01C929D129E051B5B9B2B927F54D7\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\A76612035AD6FA457880849E91B85DCC\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\A8AAB91E07610CE58ADD72A19D12F518\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\B9E5E2E31A2606F53BF9EAC765F82439\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C03B00AAD513A185283DE153A5640FFB\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C1FBC8B9EFFB7B154AA7DC90D58B9710\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C221D5577BC685D5EA0B39C929BF0620\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C55A458B0F3E8D356B33E04980CBB331\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\C90E3B66F462A365D933E80F5C164420\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\CC6B3359D13A7FD58A85AC0D143C9F23\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\CD6CB7161E494495F81BFBDE46E1A78C\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\D0919778306A28657B4122C111DD01F8\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\D422F60B40CB7BE588CB1DFD444261C4\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\D90D0F077D3200C54AEF187A5AA2C92D\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\DD7207C4F0F693054A557B6BEC92AE34\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\E2A2E147B20E0D459AB42FBE931B02FA\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\ECFFA36AD5ABF6B5AB1D0FCB7430280C\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\EE4B46632F4F6045D8D2FDF6D2C69F36\B0AA243B75D397548B3A3E9810EF19B4
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Components\F89B29DB271D0F15FBB2005A1CCD7CE6\B0AA243B75D397548B3A3E9810EF19B4
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\InstallProperties
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Features
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Patches
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4\Usage
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-2539697137-954219082-843512598-1001\Products\B0AA243B75D397548B3A3E9810EF19B4
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B342AA0B-3D57-4579-B8A3-E38901FE914B}
+
+Final directory cleanup:
+  Deleted directories:
+  [Directory] c:\users\Redacted\appdata\local\prepare_flock
+
+Removal summary: Deleted=122 Scheduled=0 Failed=0
