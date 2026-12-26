@@ -1,0 +1,305 @@
+======================== MAU Log ========================
+
+Analyzing {A2CA8CA3-0E77-4327-948C-B41D7767BBDD}...
+----------------------------------------------------------------------------------------------
+                                       UNINSTALL / ARP
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Storage controller service
+  Contact=support@marvell.com
+  DisplayName=QLGC Adapter Manager
+  DisplayVersion=8.9
+  EstimatedSize=29156
+  HelpLink=https://www.marvell.com/support.html
+  HelpTelephone=
+  InstallDate=20261208
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\05dp3lsuHZWJD6gX\
+  Language=1033
+  ModifyPath=MsiExec.exe /X{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+  NoModify=1
+  NoRepair=1
+  Publisher=Marvell Technology Group Ltd.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+  URLInfoAbout=https://www.marvell.com
+  URLUpdateInfo=
+  Version=134807552
+  VersionMajor=8
+  VersionMinor=9
+  WindowsInstaller=1
+RESOLVED: DisplayName=QLGC Adapter Manager
+RESOLVED: Publisher=Marvell Technology Group Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=<none>
+----------------------------------------------------------------------------------------------
+                                       INSTALLER BRANCH
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Storage controller service
+  Contact=support@marvell.com
+  DisplayName=QLGC Adapter Manager
+  DisplayVersion=8.9
+  EstimatedSize=29156
+  HelpLink=https://www.marvell.com/support.html
+  HelpTelephone=
+  InstallDate=20261208
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\05dp3lsuHZWJD6gX\
+  Language=1033
+  LocalPackage=C:\Windows\Installer\589bb4a9.msi
+  ModifyPath=MsiExec.exe /X{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+  NoModify=1
+  NoRepair=1
+  Publisher=Marvell Technology Group Ltd.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+  URLInfoAbout=https://www.marvell.com
+  URLUpdateInfo=
+  Version=134807552
+  VersionMajor=8
+  VersionMinor=9
+  WindowsInstaller=1
+  FBA312DCA878E43D0B58BEAA64F922C3A=v*5[m5QbZ@R_NnUQ6w}om)ta@Y-.0A]!D!v[LiV37SiHpinZa@WR*47!$afO&%3zcwy&x=7kDeV,0P4=X22JU(P&,?o^Zn^G,}be0Lqy8$@50?o}a`(ecr$3XcIs$K*%KAf?7~VFGHRiQ=a!4neG`?B9f{7+XP~WnmY_[BU0R9zqtyF`pVGD{bbXE5?S2=Y4m~,dJv~gjxipz7J9.=FRa_UaEb5o]$OI%eWZu?`@f]I@?3-Nj^@QZCtYm@oO,F2n?NMhdGZvkG!kC=f@aR!lJeJZ0mwCXYHOY8!G~`@^(.2Tv![vaCqe!A$JzG@ufoRu&zcWwR+5X@5+iulaKiG.Hi1AQ&hT(9fj}?c,HzBYx%maE3v0D9xw34X(4J~6PvptL5(&[9=t3Uuo'.L*2)~xGbV?N@]8iYEFQ,wian2OoWrQ9@16,6j}[6Q@
+  AllPatches=
+RESOLVED: DisplayName=QLGC Adapter Manager
+RESOLVED: Publisher=Marvell Technology Group Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\Windows\Installer\589bb4a9.msi
+----------------------------------------------------------------------------------------------
+                                    UPGRADECODE MEMBERSHIP
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                    COMPONENT REGISTRATION
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                         MSI DATABASE
+----------------------------------------------------------------------------------------------
+
+<cached MSI unavailable>
+LocalPackage=C:\Windows\Installer\589bb4a9.msi
+----------------------------------------------------------------------------------------------
+                                    LIVE COM REGISTRATION
+----------------------------------------------------------------------------------------------
+
+COM sweep: skipped
+----------------------------------------------------------------------------------------------
+                             APP PATHS / REGISTERED APPLICATIONS
+----------------------------------------------------------------------------------------------
+
+App Paths hits: 0; RegisteredApplications hits: 0
+----------------------------------------------------------------------------------------------
+                                RAW REGISTRY SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Raw ProductCode sweep: skipped
+----------------------------------------------------------------------------------------------
+                              NAME / PUBLISHER SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Name/publisher sweep: skipped
+----------------------------------------------------------------------------------------------
+                                        REGISTRY KEYS
+----------------------------------------------------------------------------------------------
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+----------------------------------------------------------------------------------------------
+                                      REGISTRY KEY PATHS
+----------------------------------------------------------------------------------------------
+
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\.gitattributes
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\.gitignore
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\.gitkeep
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\app.config
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\AssemblyInfo.cs
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\CHANGELOG.md
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\CONTRIBUTORS
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\Directory.Build.props
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\filelist
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\global.json
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\GongSolutionsWPFDragDrop.Build.targets
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\GongSolutionsWPFDragDrop.csproj
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\GongSolutionsWPFDragDrop.csproj.user
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\GongSolutionsWPFDragDrop.sln
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\GongSolutionsWPFDragDrop.wsf
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\Internal.props
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\LICENSE
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\MSBuild.exe
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\packages.config
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\README.md
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\Resources.resx
+  C:\Users\Redacted\AppData\Local\Marvell\QLGC Adapter Manager\telemetry_3b.cache
+----------------------------------------------------------------------------------------------
+                                            FILES
+----------------------------------------------------------------------------------------------
+
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitattributes
+  SHA256: C0E4F20C88314E4C0EA6F41E977747E07E21A2322E15C81725628B53A14CE77A
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitignore
+  SHA256: DA94DF32F9751D635AAAF89C41868815AF3D7DF3B03E2BE9D471DB6BE3E271CD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitkeep
+  SHA256: E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\app.config
+  SHA256: 7C78F6C970077DACF8C86C6008F1330A4F25EF1522BC707B8819DA6F925A7175
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\assemblyinfo.cs
+  SHA256: F9DB4D46F32F6E6239873739F5BA697CD5FC6286DDD5C4EC2B7FF6B7AE32D9D3
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\changelog.md
+  SHA256: DEEBA36227EC125D28CA75E5A1B41D3701D3626C63F12A3BDDE509F86D2E31B0
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\contributors
+  SHA256: 7C4472744E9A4BDEC37AA83CD78AAEE34FD29566BA61704C5D3AC782B51B3403
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\directory.build.props
+  SHA256: E2D57D93EDF616586052C3D8E02357E0EAD041F3A159A450660983EE56902A72
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\filelist
+  SHA256: 6CD65347957601592A5E63B46C9D4C433024B43D119A932DE2576CF078479A01
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\global.json
+  SHA256: 26FE14A6458F45754D23C671B477326EB65C730397C7EB4823F0B0AA5F66AF30
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.csproj
+  SHA256: EF437D28B52C69830F998114E8E8FDE8667288D30591D53B43583735F417F999
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.csproj.user
+  SHA256: 145CFFE34035FD45B6B2E9B80B92FD8347A72582499C58F4A4AEBF2D32157BAA
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.sln
+  SHA256: EAE562DA153AE042B27790BE1F2432315A3AA39ACD36D09170C57F43574CC892
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\internal.props
+  SHA256: 9B62E40EDF967B9C58C8E25733C850BCDBF89DC44318F73C39F2627A2BD6CC7E
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\license
+  SHA256: 2FDFF213638E2CF7E15657633D5B319692E2D5A80DF26D1336CBA13F2E549BFB
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\msbuild.exe
+  SHA256: 9AC4E30BF419ACF34EB11FF27924941505A5E8A20986561644CEAE794523AC87
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\packages.config
+  SHA256: 4640FEF179BC2A1EC37C1DF550E08C456B33D7417E917EFF8A6C5FCB35C80C34
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\readme.md
+  SHA256: 11731F3EEB7E135878931580A1BFAA5AD915E908925C4E7807EFC5CC6A6D74AF
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\resources.resx
+  SHA256: DF805DE97010ADABD6AD58ABDEA7BA82033895DC2CB048C293DB9DEA34814245
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\telemetry_3b.cache
+  SHA256: 1D15F6DF95FFC382D2978B8ADB6440DD15F1E7B4A0971B824557AC7F375AA21B
+----------------------------------------------------------------------------------------------
+                                         DIRECTORIES
+----------------------------------------------------------------------------------------------
+
+  EXISTS c:\users\Redacted\appdata\local\marvell\qlgc adapter manager
+  EXISTS c:\windows\installer
+Analysis complete in 0.7s.
+Found 55 traces.
+
+----------------------------------------------------------------------------------------------
+                                           REMOVAL
+----------------------------------------------------------------------------------------------
+
+Selected: 50
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}\UninstallString
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\EA92B49853BD2BA498ABF59FD573FB57\3AC8AC2A77E0723449C84BD17776BBDD
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\0C06B3BD697D57B43A167EAC1D1BE2C4\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\telemetry_3b.cache
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\157CB1EDBBECEBC43AB94BB3D320A9B7\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitignore
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\20C4F4C5DB0BE524C8190F59D1F381B3\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\packages.config
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\251A1636460231C42884D0C52342DF9C\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\resources.resx
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\303FDA0AE17D1E24AB39D40671C26485\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\directory.build.props
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\34B5F64F3AF107C48A9F543D56C43632\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\license
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\3905130D601B7754F87CF8105FE27DC9\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.csproj.user
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\3C90D7080EBAA8142B3D655B5A202799\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\msbuild.exe
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\4AA0375D141578C4C8B2E8E8EBEAEDCD\3AC8AC2A77E0723449C84BD17776BBDD
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\56B71CC4B52AA3E4DAFF69FEC5FE1603\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitattributes
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\72392770C3DAD5A49B42B986A961B967\3AC8AC2A77E0723449C84BD17776BBDD
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\87876AEFF67DCD443A3930E8DA8E17AD\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\global.json
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\9A33411B8AAAFCD4F98E7DB4193C80EE\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\internal.props
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\9B5D41D97772F2D4EAC69AC2E289365C\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.csproj
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\B11CE67B2E128574393455193F2CD054\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitkeep
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\B8E734D8434A4E74783A377A8D56ECCB\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\app.config
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\BD569C2712225334984DE1EE8323A171\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\readme.md
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\CE3003145C642084DA448911B054DBE2\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\assemblyinfo.cs
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\D249E5691B0E900428229BC43B73B698\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.sln
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\D60330C537D5BF442A45B1F1C41D304C\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\filelist
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\EFBA5D5089A211F4DAD15329BA05EA8C\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\changelog.md
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\FFE7EC13AEFC69945B1052E332BF3559\3AC8AC2A77E0723449C84BD17776BBDD
+  c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\contributors
+
+Deleted items:
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\license
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitkeep
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\filelist
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\readme.md
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitignore
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\app.config
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\msbuild.exe
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\global.json
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\changelog.md
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\contributors
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\resources.resx
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\.gitattributes
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\internal.props
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\packages.config
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\assemblyinfo.cs
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\telemetry_3b.cache
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\directory.build.props
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.sln
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.csproj
+  [File] c:\users\Redacted\appdata\local\marvell\qlgc adapter manager\gongsolutionswpfdragdrop.csproj.user
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}\UninstallString
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\EA92B49853BD2BA498ABF59FD573FB57\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\0C06B3BD697D57B43A167EAC1D1BE2C4\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\157CB1EDBBECEBC43AB94BB3D320A9B7\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\20C4F4C5DB0BE524C8190F59D1F381B3\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\251A1636460231C42884D0C52342DF9C\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\303FDA0AE17D1E24AB39D40671C26485\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\34B5F64F3AF107C48A9F543D56C43632\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\3905130D601B7754F87CF8105FE27DC9\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\3C90D7080EBAA8142B3D655B5A202799\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\4AA0375D141578C4C8B2E8E8EBEAEDCD\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\56B71CC4B52AA3E4DAFF69FEC5FE1603\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\72392770C3DAD5A49B42B986A961B967\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\87876AEFF67DCD443A3930E8DA8E17AD\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\9A33411B8AAAFCD4F98E7DB4193C80EE\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\9B5D41D97772F2D4EAC69AC2E289365C\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\B11CE67B2E128574393455193F2CD054\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\B8E734D8434A4E74783A377A8D56ECCB\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\BD569C2712225334984DE1EE8323A171\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\CE3003145C642084DA448911B054DBE2\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\D249E5691B0E900428229BC43B73B698\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\D60330C537D5BF442A45B1F1C41D304C\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\EFBA5D5089A211F4DAD15329BA05EA8C\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Components\FFE7EC13AEFC69945B1052E332BF3559\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\InstallProperties
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Features
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Patches
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD\Usage
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-334611650-1784700708-2953966925-1001\Products\3AC8AC2A77E0723449C84BD17776BBDD
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{A2CA8CA3-0E77-4327-948C-B41D7767BBDD}
+
+Removal summary: Deleted=50 Scheduled=0 Failed=0

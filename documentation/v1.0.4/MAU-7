@@ -1,0 +1,370 @@
+======================== MAU Log ========================
+
+Analyzing {42606658-05E1-4B83-9F98-9E6B3183731D}...
+----------------------------------------------------------------------------------------------
+                                       UNINSTALL / ARP
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Sound card management service
+  Contact=support@creative.com
+  DisplayName=Audio Service Helper
+  DisplayVersion=6.5
+  EstimatedSize=27944
+  HelpLink=https://www.creative.com/support
+  HelpTelephone=
+  InstallDate=20261125
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\rgqgn1yyLPW7BBSN\
+  Language=1033
+  ModifyPath=MsiExec.exe /X{42606658-05E1-4B83-9F98-9E6B3183731D}
+  NoModify=1
+  NoRepair=1
+  Publisher=Creative Technology Ltd.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{42606658-05E1-4B83-9F98-9E6B3183731D}
+  URLInfoAbout=https://www.creative.com
+  URLUpdateInfo=
+  Version=100990976
+  VersionMajor=6
+  VersionMinor=5
+  WindowsInstaller=1
+RESOLVED: DisplayName=Audio Service Helper
+RESOLVED: Publisher=Creative Technology Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=<none>
+----------------------------------------------------------------------------------------------
+                                       INSTALLER BRANCH
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Sound card management service
+  Contact=support@creative.com
+  DisplayName=Audio Service Helper
+  DisplayVersion=6.5
+  EstimatedSize=27944
+  HelpLink=https://www.creative.com/support
+  HelpTelephone=
+  InstallDate=20261125
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\rgqgn1yyLPW7BBSN\
+  Language=1033
+  LocalPackage=C:\WINDOWS\Installer\64d59c.msi
+  ModifyPath=MsiExec.exe /X{42606658-05E1-4B83-9F98-9E6B3183731D}
+  NoModify=1
+  NoRepair=1
+  Publisher=Creative Technology Ltd.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{42606658-05E1-4B83-9F98-9E6B3183731D}
+  URLInfoAbout=https://www.creative.com
+  URLUpdateInfo=
+  Version=100990976
+  VersionMajor=6
+  VersionMinor=5
+  WindowsInstaller=1
+  F9B71CEF2F85E4A92949427A50D582D15=WnK3hvUhY98tNZL(xX(]8-x{=?sZdA5rns_23c8nq?=wuh&!W@Zc8qz&Jhie6fqT,?VBp9v^@+RaIQwJ}`Zf*1Dni?sF~o5et]J$2)ZHQ3~24?I0bqAB'+q@XLd3Z$[H&=?sesKv[0[EfIX!CPk.d@P6@Qvdnw8-rEf.Z[JDD@$+'bXN,-Y2Vx%@4GQLq?K8k)Pg^jjd?_ppJx'PX9)]+fXk2USRWMG.C3.lPA]YScgM%HqarJ2!Rpr's@c-id=xGC8y?EHkWPu8[8Fecr1hh,d!fAS`O'T+h=Vgg~D,(ekxZ0.7{_BRU?52Ah4'Z&_I{3uuQiVe!9kX[+Ssr48h`?'tT7V)8=5I~+90ZJ*yQ1$ydQ)@p@fMDhGU08nq-&xOZPuAM9z3As[FZ83A'J-gL460n?PIxaBu(Lz@@Qb8^9S@L=&=y+!2}RTg
+  AllPatches=
+RESOLVED: DisplayName=Audio Service Helper
+RESOLVED: Publisher=Creative Technology Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\64d59c.msi
+----------------------------------------------------------------------------------------------
+                                    UPGRADECODE MEMBERSHIP
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                    COMPONENT REGISTRATION
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                         MSI DATABASE
+----------------------------------------------------------------------------------------------
+
+Cached MSI:
+  Path: C:\WINDOWS\Installer\64d59c.msi
+  SHA256: F1D7C3DB14089494899CA7FF7D180423491AF7DD6D8E7CC5AE06D5C82EA03D0E
+  Network: No active network connection detected
+  VirusTotal Report: https://www.virustotal.com/gui/file/
+  Sigcheck: Skipped
+Reading cached MSI: C:\WINDOWS\Installer\64d59c.msi
+RESOLVED: DisplayName=Audio Service Helper
+RESOLVED: Publisher=Creative Technology Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\64d59c.msi
+[Property]
+  P40C623453 | 8dfcdb43f291
+  PB843EF835 | 7e8a8f3d4037
+  P97C343F7F | 80561710cd57
+  ARPURLINFOABOUT | https://www.creative.com
+  ARPHELPLINK | https://www.creative.com/support
+  ARPCONTACT | support@creative.com
+  ARPCOMMENTS | Sound card management service
+  ARPNOREPAIR | yes
+  ARPNOMODIFY | 1
+  Manufacturer | Creative Technology Ltd.
+  ProductCode | {42606658-05E1-4B83-9F98-9E6B3183731D}
+  ProductLanguage | 1033
+  ProductName | Audio Service Helper
+  ProductVersion | 6.5
+  UpgradeCode | {1CD2C0AA-E3CE-4BB1-A2A5-487FAE3FE04E}
+  SecureCustomProperties | ARPNOMODIFY;ARPNOREPAIR
+  MsiHiddenProperties | WixSilentExec64CmdLine
+[Registry]
+  <none>
+[Class]
+  <none>
+[ProgId]
+  <none>
+[TypeLib]
+  <none>
+[Extension]
+  <none>
+[AppId]
+  <none>
+[Directory]
+  dir80df1df6c4444603a9fb60242f763dbf | dir75e9ce8ae7f84f20b89c762677828eee | jbnwd3ay|Audio Service Helper
+  dir75e9ce8ae7f84f20b89c762677828eee | LocalAppDataFolder | Creative
+  LocalAppDataFolder | TARGETDIR | .
+  TARGETDIR |  | SourceDir
+[Component]
+  cmp88929a2f6c174bba89682e5e52b9b0a1 | {C4952A55-0F27-4329-9F7C-DB718533FFA1} | dir80df1df6c4444603a9fb60242f763dbf | 0 | filddf55e2f522344b097cc4999781ba512
+  cmp688d5dc682a84e3b9b344ece3d0e576d | {477C881D-71B3-4FF7-8321-C1AA2C9871D7} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil812d2f9e4ece4f50aa7b05aec7b54de0
+  cmpb814b252595e4ff48dedb4119303d907 | {EF54C593-DF59-4C64-91F6-AAFE10D20DBD} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil554f914d68b0455b9dfc3962420b7889
+  cmp68a5e391821b4efabd3fa1f264d89a71 | {1DA4FF50-2367-43F3-B073-FB82061CA96C} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil90a7a30c80f946d78c335e363c098ac7
+  cmped0a4234c52648a798e24041a9cb76b2 | {1808D508-4BDD-49EF-8311-7E37E2F46004} | dir80df1df6c4444603a9fb60242f763dbf | 0 | filb1eee8f938b748febe6aa9710459a06d
+  cmp79b081edca324387b108639a2b024d77 | {80C2A327-81C8-4827-BFF4-71507606504D} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil406b1c46e8ae4d769545e804888f4a84
+  cmp625563a0b0714b47a327a1a961f0110f | {9C2507BC-1C0D-4493-BA4A-A26F2C551A5C} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil813d19b2182f4fca9129b79c22454b30
+  cmp706b43061b0f43f2a0ab6fcc742a1531 | {5407548D-9DBC-4CD6-ACC8-16F1F049E11F} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil4efa6b44e61e4469b165258fbc51565e
+  cmp10f24884e5ee4efe9518af0504e7dd4b | {9BFFC240-F43D-4BB5-8277-6F97688A5B2D} | dir80df1df6c4444603a9fb60242f763dbf | 0 | filb1b0aef96e4243b6a19f977045d996ac
+  cmp73ac9fa448bb4225ba14ebc40dec35f9 | {32A98423-A44F-4A36-AF42-B47C48EBFAB9} | dir80df1df6c4444603a9fb60242f763dbf | 0 | filfdef1eb228db49ebbc71b5ab61ad776b
+  cmp5442a41b5d254bb0bdbc8abf333f893d | {6C6AD911-1980-431D-BB72-9597C6B14584} | dir80df1df6c4444603a9fb60242f763dbf | 0 | filcf25404dfa6d4ae8869cbb28a5acd6a2
+  cmpaa709205b5ed463995c658b5ba0785c0 | {546C8A39-30F2-4F47-9C72-0CC34F41E3B0} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil3f6cc247c20d4e0aa19fc61012b69b44
+  cmp0d02807565de46c2a865de06c1240760 | {82AF5BBB-6A82-4D62-A159-A34671E6A7F9} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil6df7bd1397c24ec39b082ec05d2eeb6c
+  cmp88ffe34baae144abb89b219e16475aca | {94AA6671-94E3-401A-8647-252BCAF32902} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fildfb4f3d5d67f4a46b18ae6c86fbe2276
+  cmp0ea7a5699438445ebac9038fc43e0fa2 | {7B6061FF-B3F1-46C2-B293-385AC70A3EF8} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil0a443d3ac8c7476e929a1b3e3ac0dc49
+  cmp04778fd9ea7b4ea095384e0f4213fe3a | {FFD5C6EA-45C2-493A-AB6D-19341886A768} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil9afa3c3cde9c49368a1c23742447b65a
+  cmp3dfd37d40f5546ae8e23d68aa41f51e2 | {8261D4EE-8F67-415D-B0F0-1A862AEEC1C4} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil082f4646124a496f85e439834fe3deed
+  cmp32a48cbc08d940cf8e11ab621af51045 | {8BA61699-8A69-452F-A727-AB4103E02EF9} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil97c65792a9594648b114dc83b1f3b03b
+  cmp26ee49d855ca4720b6b3e6237ec452ea | {BA805F8E-6BD2-4D48-8490-C56246208EE2} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil98916fbc33e7442284afbf31ce8cd6a4
+  cmp2c0a62ae9e8d4d11a32ded1513118a79 | {9D08174D-75BB-42B4-A2A6-66A158CA574E} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil76a24dd2017c43a285b0ba8a9d99808b
+  cmpa925bd7734bb4c639bb35bcfa25169cc | {7248CBD2-DA7E-4A17-86FE-FA528E73A74D} | dir80df1df6c4444603a9fb60242f763dbf | 0 | fil2ef02e4821654cb2b96bc88cc5753324
+  cmp0f3ee360539146b29889a9b8a9bb6f3f | {A5A9398F-743E-45C7-89D0-5300913089C2} | dir80df1df6c4444603a9fb60242f763dbf | 0 | filebb2ea4091b44f97abf86e544132157e
+[File]
+  filddf55e2f522344b097cc4999781ba512 | cmp88929a2f6c174bba89682e5e52b9b0a1 | npsui9hs.wsf|FinancialReporting.wsf | 1015 | 
+  fil812d2f9e4ece4f50aa7b05aec7b54de0 | cmp688d5dc682a84e3b9b344ece3d0e576d | ksxa9huw.git|.gitattributes | 52 | 
+  fil554f914d68b0455b9dfc3962420b7889 | cmpb814b252595e4ff48dedb4119303d907 | 4f0ltdfo.git|.gitignore | 66 | 
+  fil90a7a30c80f946d78c335e363c098ac7 | cmp68a5e391821b4efabd3fa1f264d89a71 | yiziwzab.git|.gitkeep | 0 | 
+  filb1eee8f938b748febe6aa9710459a06d | cmped0a4234c52648a798e24041a9cb76b2 | khwxpikq.con|app.config | 695 | 
+  fil406b1c46e8ae4d769545e804888f4a84 | cmp79b081edca324387b108639a2b024d77 | cnob-v1d.cs|AssemblyInfo.cs | 468 | 
+  fil813d19b2182f4fca9129b79c22454b30 | cmp625563a0b0714b47a327a1a961f0110f | cy0jsapo.md|CHANGELOG.md | 561 | 
+  fil4efa6b44e61e4469b165258fbc51565e | cmp706b43061b0f43f2a0ab6fcc742a1531 | vmeq2zqp|CONTRIBUTORS | 61 | 
+  filb1b0aef96e4243b6a19f977045d996ac | cmp10f24884e5ee4efe9518af0504e7dd4b | fko-howa.pro|Directory.Build.props | 274 | 
+  filfdef1eb228db49ebbc71b5ab61ad776b | cmp73ac9fa448bb4225ba14ebc40dec35f9 | filelist | 355 | 
+  filcf25404dfa6d4ae8869cbb28a5acd6a2 | cmp5442a41b5d254bb0bdbc8abf333f893d | tgg5l6-x.pro|FinancialReporting.Common.props | 3801 | 
+  fil3f6cc247c20d4e0aa19fc61012b69b44 | cmpaa709205b5ed463995c658b5ba0785c0 | fkoih5yb.csp|FinancialReporting.csproj | 4126 | 
+  fil6df7bd1397c24ec39b082ec05d2eeb6c | cmp0d02807565de46c2a865de06c1240760 | uyycfg0s.use|FinancialReporting.csproj.user | 3055 | 
+  fildfb4f3d5d67f4a46b18ae6c86fbe2276 | cmp88ffe34baae144abb89b219e16475aca | 7marhmkm.sln|FinancialReporting.sln | 1005 | 
+  fil0a443d3ac8c7476e929a1b3e3ac0dc49 | cmp0ea7a5699438445ebac9038fc43e0fa2 | bnogxmch.jso|global.json | 86 | 
+  fil9afa3c3cde9c49368a1c23742447b65a | cmp04778fd9ea7b4ea095384e0f4213fe3a | zuwxvxlf.tar|Internal.targets | 4168 | 
+  fil082f4646124a496f85e439834fe3deed | cmp3dfd37d40f5546ae8e23d68aa41f51e2 | LICENSE | 1007 | 
+  fil97c65792a9594648b114dc83b1f3b03b | cmp32a48cbc08d940cf8e11ab621af51045 | MSBuild.exe | 252312 | 4.8.9032.0
+  fil98916fbc33e7442284afbf31ce8cd6a4 | cmp26ee49d855ca4720b6b3e6237ec452ea | t6lvzlvr.con|packages.config | 213 | 
+  fil76a24dd2017c43a285b0ba8a9d99808b | cmp2c0a62ae9e8d4d11a32ded1513118a79 | README.md | 666 | 
+  fil2ef02e4821654cb2b96bc88cc5753324 | cmpa925bd7734bb4c639bb35bcfa25169cc | vzcim2jb.res|Resources.resx | 28303127 | 
+  filebb2ea4091b44f97abf86e544132157e | cmp0f3ee360539146b29889a9b8a9bb6f3f | yphmkf1f.dat|settings_3f4.dat | 156 | 
+[ServiceInstall]
+  <none>
+[CustomAction]
+  SetCA_af6936b9e1bc4fe694a237050625ac09 | 51 | CA_af6936b9e1bc4fe694a237050625ac09 | [System64Folder]wscript.exe
+  CA_af6936b9e1bc4fe694a237050625ac09 | 242 | CA_af6936b9e1bc4fe694a237050625ac09 | //B //NoLogo "[dir80df1df6c4444603a9fb60242f763dbf]FinancialReporting.wsf"
+[Binary]
+  <none>
+[InstallExecuteSequence]
+  CostInitialize |  | 800
+  FileCost |  | 900
+  CostFinalize |  | 1000
+  InstallValidate |  | 1400
+  InstallInitialize |  | 1500
+  InstallFiles |  | 4000
+  InstallFinalize |  | 6600
+  PublishFeatures |  | 6300
+  PublishProduct |  | 6400
+  SetCA_af6936b9e1bc4fe694a237050625ac09 | NOT REMOVE~="ALL" | 6601
+  CA_af6936b9e1bc4fe694a237050625ac09 | NOT REMOVE~="ALL" | 6602
+  ValidateProductID |  | 700
+  ProcessComponents |  | 1600
+  UnpublishFeatures |  | 1800
+  RemoveFiles |  | 3500
+  RegisterUser |  | 6000
+  RegisterProduct |  | 6100
+[Shortcut]
+  <none>
+RESOLVED: DisplayName=Audio Service Helper
+RESOLVED: Publisher=Creative Technology Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\64d59c.msi
+----------------------------------------------------------------------------------------------
+                                    LIVE COM REGISTRATION
+----------------------------------------------------------------------------------------------
+
+COM sweep: skipped
+----------------------------------------------------------------------------------------------
+                             APP PATHS / REGISTERED APPLICATIONS
+----------------------------------------------------------------------------------------------
+
+App Paths hits: 0; RegisteredApplications hits: 0
+----------------------------------------------------------------------------------------------
+                                RAW REGISTRY SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Raw ProductCode sweep: skipped
+----------------------------------------------------------------------------------------------
+                              NAME / PUBLISHER SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Name/publisher sweep: skipped
+----------------------------------------------------------------------------------------------
+                                        REGISTRY KEYS
+----------------------------------------------------------------------------------------------
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{42606658-05E1-4B83-9F98-9E6B3183731D}
+----------------------------------------------------------------------------------------------
+                                      REGISTRY KEY PATHS
+----------------------------------------------------------------------------------------------
+
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\.gitattributes
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\.gitignore
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\.gitkeep
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\app.config
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\AssemblyInfo.cs
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\CHANGELOG.md
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\CONTRIBUTORS
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\Directory.Build.props
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\filelist
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\FinancialReporting.Common.props
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\FinancialReporting.csproj
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\FinancialReporting.csproj.user
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\FinancialReporting.sln
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\FinancialReporting.wsf
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\global.json
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\Internal.targets
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\LICENSE
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\MSBuild.exe
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\packages.config
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\README.md
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\Resources.resx
+  C:\Users\Redacted\AppData\Local\Creative\Audio Service Helper\settings_3f4.dat
+----------------------------------------------------------------------------------------------
+                                            FILES
+----------------------------------------------------------------------------------------------
+
+  c:\users\Redacted\appdata\local\creative\audio service helper\.gitattributes
+  c:\users\Redacted\appdata\local\creative\audio service helper\.gitignore
+  c:\users\Redacted\appdata\local\creative\audio service helper\.gitkeep
+  c:\users\Redacted\appdata\local\creative\audio service helper\app.config
+  c:\users\Redacted\appdata\local\creative\audio service helper\assemblyinfo.cs
+  c:\users\Redacted\appdata\local\creative\audio service helper\changelog.md
+  c:\users\Redacted\appdata\local\creative\audio service helper\contributors
+  c:\users\Redacted\appdata\local\creative\audio service helper\directory.build.props
+  c:\users\Redacted\appdata\local\creative\audio service helper\filelist
+  c:\users\Redacted\appdata\local\creative\audio service helper\financialreporting.common.props
+  c:\users\Redacted\appdata\local\creative\audio service helper\financialreporting.csproj
+  c:\users\Redacted\appdata\local\creative\audio service helper\financialreporting.csproj.user
+  c:\users\Redacted\appdata\local\creative\audio service helper\financialreporting.sln
+  c:\users\Redacted\appdata\local\creative\audio service helper\financialreporting.wsf
+  c:\users\Redacted\appdata\local\creative\audio service helper\global.json
+  c:\users\Redacted\appdata\local\creative\audio service helper\internal.targets
+  c:\users\Redacted\appdata\local\creative\audio service helper\license
+  c:\users\Redacted\appdata\local\creative\audio service helper\msbuild.exe
+  c:\users\Redacted\appdata\local\creative\audio service helper\packages.config
+  c:\users\Redacted\appdata\local\creative\audio service helper\readme.md
+  c:\users\Redacted\appdata\local\creative\audio service helper\resources.resx
+  c:\users\Redacted\appdata\local\creative\audio service helper\settings_3f4.dat
+----------------------------------------------------------------------------------------------
+                                         DIRECTORIES
+----------------------------------------------------------------------------------------------
+
+  MISSING c:\users\Redacted\appdata\local\creative\audio service helper
+  EXISTS c:\windows\installer
+Analysis complete in 1,5s.
+Found 118 traces.
+
+----------------------------------------------------------------------------------------------
+                                           REMOVAL
+----------------------------------------------------------------------------------------------
+
+Selected: 31
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{42606658-05E1-4B83-9F98-9E6B3183731D}
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{42606658-05E1-4B83-9F98-9E6B3183731D}\UninstallString
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\InstallProperties
+  c:\windows\installer\64d59c.msi
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\AA0C2DC1EC3E1BB42A5A84F7EAF30EE4\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\042CFFB9D34F5BB42877F67986A8B5D2\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\05FF4AD176323F340B37BF2860C19AC6\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\119DA6C60891D134BB2759796C1B5448\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\1766AA493E49A104687452B2AC3F9220\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\2DBC8427E7AD71A468EFAF25E8377AD4\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\32489A23F44A63A4FA244BC784BEAF9B\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\395C45FE95FD46C4196FAAEF012DD0DB\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\55A2594C72F09234F9C7BD175833FF1A\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\723A2C088C187284FB4F1705676005D4\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\805D8081DDB4FE943811E7732E4F0640\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\93A8C6452F0374F4C927C03CF4143E0B\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\99616AB896A8F2547A72BA14300EE29F\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\AE6C5DFF2C54A394BAD6914381687A86\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\BBB5FA2828A626D41A953A64176E7A9F\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\CB7052C9D0C13944ABA42AF6C255A1C5\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\D188C7743B177FF438121CAAC289177D\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\D47180D9BB574B242A6A661A85AC75E4\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\D8457045CBD96DC4CA8C611F0F941EF1\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\E8F508AB2DB684D448095C266402E82E\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\EE4D162876F8D5140B0FA168A2EE1C4C\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\F8939A5AE3477C54980D35001903982C\856606241E5038B4F989E9B6133837D1
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\FF1606B71F3B2C642B3983A57CA0E38F\856606241E5038B4F989E9B6133837D1
+
+Deleted items:
+  [File] c:\windows\installer\64d59c.msi
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{42606658-05E1-4B83-9F98-9E6B3183731D}\UninstallString
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\AA0C2DC1EC3E1BB42A5A84F7EAF30EE4\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\042CFFB9D34F5BB42877F67986A8B5D2\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\05FF4AD176323F340B37BF2860C19AC6\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\119DA6C60891D134BB2759796C1B5448\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\1766AA493E49A104687452B2AC3F9220\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\2DBC8427E7AD71A468EFAF25E8377AD4\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\32489A23F44A63A4FA244BC784BEAF9B\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\395C45FE95FD46C4196FAAEF012DD0DB\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\55A2594C72F09234F9C7BD175833FF1A\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\723A2C088C187284FB4F1705676005D4\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\805D8081DDB4FE943811E7732E4F0640\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\93A8C6452F0374F4C927C03CF4143E0B\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\99616AB896A8F2547A72BA14300EE29F\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\AE6C5DFF2C54A394BAD6914381687A86\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\BBB5FA2828A626D41A953A64176E7A9F\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\CB7052C9D0C13944ABA42AF6C255A1C5\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\D188C7743B177FF438121CAAC289177D\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\D47180D9BB574B242A6A661A85AC75E4\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\D8457045CBD96DC4CA8C611F0F941EF1\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\E8F508AB2DB684D448095C266402E82E\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\EE4D162876F8D5140B0FA168A2EE1C4C\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\F8939A5AE3477C54980D35001903982C\856606241E5038B4F989E9B6133837D1
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Components\FF1606B71F3B2C642B3983A57CA0E38F\856606241E5038B4F989E9B6133837D1
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\InstallProperties
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Features
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Patches
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1\Usage
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1496907813-1051713676-4153791050-1001\Products\856606241E5038B4F989E9B6133837D1
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{42606658-05E1-4B83-9F98-9E6B3183731D}
+
+Removal summary: Deleted=31 Scheduled=0 Failed=0

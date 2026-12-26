@@ -1,0 +1,293 @@
+======================== MAU Log ========================
+
+Analyzing {B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}...
+----------------------------------------------------------------------------------------------
+                                       UNINSTALL / ARP
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Storage controller service
+  Contact=support@marvell.com
+  DisplayName=RAID Configuration Utility
+  DisplayVersion=7.8
+  EstimatedSize=23184
+  HelpLink=https://www.marvell.com/support.html
+  HelpTelephone=
+  InstallDate=20261208
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\2tcieijk1vvMTgIf\
+  Language=1033
+  ModifyPath=MsiExec.exe /X{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+  NoModify=1
+  NoRepair=1
+  Publisher=Marvell Technology Group Ltd.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+  URLInfoAbout=https://www.marvell.com
+  URLUpdateInfo=
+  Version=117964800
+  VersionMajor=7
+  VersionMinor=8
+  WindowsInstaller=1
+RESOLVED: DisplayName=RAID Configuration Utility
+RESOLVED: Publisher=Marvell Technology Group Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=<none>
+----------------------------------------------------------------------------------------------
+                                       INSTALLER BRANCH
+----------------------------------------------------------------------------------------------
+
+  AuthorizedCDFPrefix=
+  Comments=Storage controller service
+  Contact=support@marvell.com
+  DisplayName=RAID Configuration Utility
+  DisplayVersion=7.8
+  EstimatedSize=23184
+  HelpLink=https://www.marvell.com/support.html
+  HelpTelephone=
+  InstallDate=20261208
+  InstallLocation=
+  InstallSource=C:\Users\Redacted\AppData\Local\Temp\2tcieijk1vvMTgIf\
+  Language=1033
+  LocalPackage=C:\WINDOWS\Installer\186a6a92.msi
+  ModifyPath=MsiExec.exe /X{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+  NoModify=1
+  NoRepair=1
+  Publisher=Marvell Technology Group Ltd.
+  Readme=
+  Size=
+  UninstallString=MsiExec.exe /X{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+  URLInfoAbout=https://www.marvell.com
+  URLUpdateInfo=
+  Version=117964800
+  VersionMajor=7
+  VersionMinor=8
+  WindowsInstaller=1
+  F5EDF64CF62844896A58656495DA19294=SeKOz^Cvg9NRe*{!Tx!I_l6]J7`BL?hlXK&PkJ9OQs=6bPad)9X$]VmGb%E&GnW0{lrv&@9]zs5h^.QsW2NL5E~i0?,nPf0XZs~f2ug,)iv60@q7p(e1I7e]w]0kkub!{8n^]NYW5nHmndNoqDXw%AmsOoi}C]r6OkkFc!n6)9I'lZBB$_88(g`@=a4tB@fe6u)=8Bu8Erj.H4]y6A)vsGLZxlll5e[a3x[[-?8mxX]RH'eep'Fahmd2%A1J}=o}Aozc`+-OXi%U29v-S+&_b'6dw{TrC0-cu=G4^l[[(TL`?_4oR[G}p@0[VJ1gK=[lUx%M&s*V1Ar)zQvlG$6w4)v+7AH'D9Epp5T7}n'=&w`y9wT~U994KPW,eQroIjbse*Rvu8(OGg_fpkm+VGmOXU!pW@vV9-UJk{Wac3s(PV1gW?Vsue%1+_+,
+  AllPatches=
+RESOLVED: DisplayName=RAID Configuration Utility
+RESOLVED: Publisher=Marvell Technology Group Ltd.
+RESOLVED: InstallLocation=
+RESOLVED: LocalPackage=C:\WINDOWS\Installer\186a6a92.msi
+----------------------------------------------------------------------------------------------
+                                    UPGRADECODE MEMBERSHIP
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                    COMPONENT REGISTRATION
+----------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+                                         MSI DATABASE
+----------------------------------------------------------------------------------------------
+
+<cached MSI unavailable>
+LocalPackage=C:\WINDOWS\Installer\186a6a92.msi
+----------------------------------------------------------------------------------------------
+                                    LIVE COM REGISTRATION
+----------------------------------------------------------------------------------------------
+
+COM sweep: skipped
+----------------------------------------------------------------------------------------------
+                             APP PATHS / REGISTERED APPLICATIONS
+----------------------------------------------------------------------------------------------
+
+App Paths hits: 0; RegisteredApplications hits: 0
+----------------------------------------------------------------------------------------------
+                                RAW REGISTRY SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Raw ProductCode sweep: skipped
+----------------------------------------------------------------------------------------------
+                              NAME / PUBLISHER SWEEP (OPTIONAL)
+----------------------------------------------------------------------------------------------
+
+Name/publisher sweep: skipped
+----------------------------------------------------------------------------------------------
+                                        REGISTRY KEYS
+----------------------------------------------------------------------------------------------
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+----------------------------------------------------------------------------------------------
+                                      REGISTRY KEY PATHS
+----------------------------------------------------------------------------------------------
+
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\.gitattributes
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\.gitignore
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\.gitkeep
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\app.config
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\AssemblyInfo.cs
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\BondAttributes.Compile.targets
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\BondAttributes.csproj
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\BondAttributes.csproj.user
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\BondAttributes.Shared.props
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\BondAttributes.sln
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\BondAttributes.wsf
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\CHANGELOG.md
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\CONTRIBUTORS
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\data_ebc672a.cache
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\Directory.Build.props
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\filelist
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\LICENSE
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\MSBuild.exe
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\NuGet.config
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\packages.config
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\README.md
+  C:\Users\Anastacia\AppData\Local\Marvell\RAID Configuration Utility\Resources.resx
+----------------------------------------------------------------------------------------------
+                                            FILES
+----------------------------------------------------------------------------------------------
+
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitattributes
+  SHA256: C0E4F20C88314E4C0EA6F41E977747E07E21A2322E15C81725628B53A14CE77A
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitignore
+  SHA256: DA94DF32F9751D635AAAF89C41868815AF3D7DF3B03E2BE9D471DB6BE3E271CD
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitkeep
+  SHA256: E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\app.config
+  SHA256: B9CD234D005153B78BAAAEA4BD1B6736C74FC156A1EC6143B0B925C9AE18C289
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\assemblyinfo.cs
+  SHA256: 21E1D7DFCAAFCC57BB86D60CC4A772A60BD2A12247AB84DEFE2E9EE02DD627D6
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.csproj.user
+  SHA256: B19FED90D6FEBB32469DA7464D0D6147DBAB271F64146A26040BE996E408B32E
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.shared.props
+  SHA256: 1C04508944205CC64E429A79A1F610E0D2B3EE34EA506DCDECFBEEC7B7D3370B
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.sln
+  SHA256: 6C052AEF68B7580A2395048F7A4B23680F56AF843FB917CF3F20CDC29D580D05
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\changelog.md
+  SHA256: F831C3DB22B9B63C15A2FD2CD114C9A7CEEA005D32BB1D8B454078CD42BE525B
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\contributors
+  SHA256: 0F2388AB5458CDD781E2C9C4DF287EC3B95B2E7C6C2EE3E275304C132A8A1D3F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\data_ebc672a.cache
+  SHA256: 81B89A60FC0925DE74738A5696CFDC53E335308EAB8E0D06D7A952CD5B14D625
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\directory.build.props
+  SHA256: E2D57D93EDF616586052C3D8E02357E0EAD041F3A159A450660983EE56902A72
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\filelist
+  SHA256: FFDA6556E9B8E646EF317A678E8DFD36FE2AC86F83279F7E68FD5F72B370AD62
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\license
+  SHA256: 1191E8C19C5BD6342333E1FD19303C99E7B91D81BC32B0BA035D3AA90CF14165
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\nuget.config
+  SHA256: 7CF9C98CDFE6575F757CE573DFD192C685471F399874C5183AC5FB28A2D453BF
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\packages.config
+  SHA256: CE6A2E0FD4E050846C1DC3EB99849E4BDDCDE228BA4DAF5297D2681B35D5F34D
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\resources.resx
+  SHA256: 42D18D697506B2003F89EAED2B38EDE8657E640715832C47262F9F70002F0FED
+----------------------------------------------------------------------------------------------
+                                         DIRECTORIES
+----------------------------------------------------------------------------------------------
+
+  EXISTS c:\users\anastacia\appdata\local\marvell\raid configuration utility
+  EXISTS c:\windows\installer
+Analysis complete in 1.1s.
+Found 55 traces.
+
+----------------------------------------------------------------------------------------------
+                                           REMOVAL
+----------------------------------------------------------------------------------------------
+
+Selected: 47
+
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}\UninstallString
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\InstallProperties
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Usage
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Features
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Patches
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\1151689728F536147BE2994FAC747CB9\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\06E5A36344987084F965697253DF6E0C\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\app.config
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\0BBB416CC125DDD4692A3AADD49D477B\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\contributors
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\22DEEF367158A7E48A96D2172BF02F2D\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.sln
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\39166031789FE1B438EC5EABDB65FF3A\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\assemblyinfo.cs
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\3AC8695BEFE219144A861C25DCCBBFE3\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.csproj.user
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\46477C69A6A0FD14DA645A90C75CB38B\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\directory.build.props
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\49503B65ADDF14746842821A307B67CA\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\filelist
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\4BDB402B6FFA59143B90845DA6A956A0\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitignore
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\568EA6DBE471B014B927C4AAEFAB86B1\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8427A5545EE58AB4DAA557514B075014\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.shared.props
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8E0EDC69712BC6C4F98636C89849EFFA\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\resources.resx
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8EA8992ED8C54ED439685B9C5EA23BA3\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8F3CBAC77B33F494A92C3780C58915C1\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\data_ebc672a.cache
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\AF216CFC7F8DA31418A4FD995DDB6C4D\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\D1AF2BB6B5534E848A9E2AA0C06D02A7\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitattributes
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\D49389FF40321DA45AF33A73A67DFB7E\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitkeep
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\D6F8F358C45FE4D40BB76B92D4C1752D\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\license
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\DB6BA444CC3E50347B217B39113FC7CD\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\packages.config
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\E2990BA0D2CD74E428D0D11FF514953F\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\EBF417B3E00CD5248A70E8989E990A44\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\nuget.config
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\EF1677DFC3664A341A4CA6FF40FD5B66\C17D2B1B0DB55D6428FDFC12EB599D1F
+  HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\F8D3EB032C153F743AC8593A6B4D1ECB\C17D2B1B0DB55D6428FDFC12EB599D1F
+  c:\users\anastacia\appdata\local\marvell\raid configuration utility\changelog.md
+
+Deleted items:
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\license
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\filelist
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitkeep
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\app.config
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitignore
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\contributors
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\nuget.config
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\changelog.md
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\resources.resx
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\.gitattributes
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\assemblyinfo.cs
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\packages.config
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.sln
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\data_ebc672a.cache
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\directory.build.props
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.csproj.user
+  [File] c:\users\anastacia\appdata\local\marvell\raid configuration utility\bondattributes.shared.props
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}\UninstallString
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UpgradeCodes\1151689728F536147BE2994FAC747CB9\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\06E5A36344987084F965697253DF6E0C\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\0BBB416CC125DDD4692A3AADD49D477B\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\22DEEF367158A7E48A96D2172BF02F2D\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\39166031789FE1B438EC5EABDB65FF3A\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\3AC8695BEFE219144A861C25DCCBBFE3\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\46477C69A6A0FD14DA645A90C75CB38B\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\49503B65ADDF14746842821A307B67CA\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\4BDB402B6FFA59143B90845DA6A956A0\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\568EA6DBE471B014B927C4AAEFAB86B1\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8427A5545EE58AB4DAA557514B075014\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8E0EDC69712BC6C4F98636C89849EFFA\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8EA8992ED8C54ED439685B9C5EA23BA3\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\8F3CBAC77B33F494A92C3780C58915C1\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\AF216CFC7F8DA31418A4FD995DDB6C4D\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\D1AF2BB6B5534E848A9E2AA0C06D02A7\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\D49389FF40321DA45AF33A73A67DFB7E\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\D6F8F358C45FE4D40BB76B92D4C1752D\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\DB6BA444CC3E50347B217B39113FC7CD\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\E2990BA0D2CD74E428D0D11FF514953F\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\EBF417B3E00CD5248A70E8989E990A44\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\EF1677DFC3664A341A4CA6FF40FD5B66\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegValue] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Components\F8D3EB032C153F743AC8593A6B4D1ECB\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\InstallProperties
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Features
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Patches
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F\Usage
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-21-1953521560-3419905943-2824422239-1002\Products\C17D2B1B0DB55D6428FDFC12EB599D1F
+  [RegKey] HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{B1B2D71C-5BD0-46D5-82DF-CF21BE95D9F1}
+
+Removal summary: Deleted=47 Scheduled=0 Failed=0
